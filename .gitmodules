@@ -1,0 +1,3 @@
+[submodule "gar"]
+	path = gar
+	url = https://github.com/alexb1200/gameautoresearch-snakeduel

@@ -1,0 +1,33 @@
+{
+ "bots": [
+  "random_safe",
+  "floodfill"
+ ],
+ "programs": {
+  "gpt55_P2B": {
+   "path": "data/frozen/policies/P2/B",
+   "policy_sha256": "22d342c7f0348064dcbb6c4fc95cd90ec86d1bedb619fdc1a6102cb7bd910772"
+  },
+  "gpt55_P3A": {
+   "path": "data/frozen/policies/P3/A",
+   "policy_sha256": "171100886f8ae73fa7774e7f102671b58814f79002e6a6c9847c5b0e2bd0894a"
+  },
+  "gpt55_P3B": {
+   "path": "data/frozen/policies/P3/B",
+   "policy_sha256": "6aeadee434e1315d55024303d6528b01fb951a83f42169142bd8014c60b2126d"
+  },
+  "deepseek_P2B": {
+   "path": "data/frozen/policies/DS_P2/B",
+   "policy_sha256": "ca7b25b5a7226b73ae125c830f53b45a11d8b980b513fd75c8c7bc5f437404d3"
+  },
+  "deepseek_P3A": {
+   "path": "data/frozen/policies/DS_P3/A",
+   "policy_sha256": "863c1f8595e614eb39b6eb4749fd31b739efb54d336b2194198573369b9365e7"
+  },
+  "deepseek_P3B": {
+   "path": "data/frozen/policies/DS_P3/B",
+   "policy_sha256": "de4a318083e2e9257a8359d62c504ad91b52228ad6546c8c46cb5643e4037747"
+  }
+ },
+ "note": "Bots are in the GAR fork (simulators/snake/reference/bots.py). Paths are relative to the repo root."
+}

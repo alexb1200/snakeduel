@@ -1,0 +1,1942 @@
+{
+ "models": [
+  "openai/gpt-5.1-codex-mini",
+  "openai/gpt-5.1-codex-mini"
+ ],
+ "config": {
+  "width": 10,
+  "height": 10,
+  "max_rounds": 100,
+  "seed": 103,
+  "compute_s": 2.0,
+  "game_tokens": 150000,
+  "game_usd": 0.25,
+  "setup_tokens": 60000,
+  "backend": "docker"
+ },
+ "winner": 0,
+ "winner_model": "openai/gpt-5.1-codex-mini",
+ "end_reason": "opponent_dead",
+ "rounds": 61,
+ "snakes": [
+  {
+   "model": "openai/gpt-5.1-codex-mini",
+   "score": 16,
+   "alive": true,
+   "death_reason": null,
+   "setup_ok": true,
+   "setup_tokens": 7116,
+   "setup_usd": 0.00516,
+   "game_tokens": 7108,
+   "game_usd": 0.00504,
+   "checkpoint_usd": 0.02013,
+   "checkpoints": 60,
+   "ctx_llm_calls": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 2,
+   "auto_revisions": 0,
+   "installed": 2
+  },
+  {
+   "model": "openai/gpt-5.1-codex-mini",
+   "score": 13,
+   "alive": false,
+   "death_reason": "self",
+   "setup_ok": true,
+   "setup_tokens": 8040,
+   "setup_usd": 0.00665,
+   "game_tokens": 4261,
+   "game_usd": 0.00323,
+   "checkpoint_usd": 0.02198,
+   "checkpoints": 60,
+   "ctx_llm_calls": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 1,
+   "auto_revisions": 0,
+   "installed": 1
+  }
+ ],
+ "agent_log": [
+  [
+   {
+    "tag": "setup1",
+    "tokens": 1730,
+    "cost": 0.00125897,
+    "reply_chars": 1835
+   },
+   {
+    "tag": "practice1",
+    "result": "practice bot won (you died: head_on); game ended by both_dead",
+    "errors": 0,
+    "apples": 0
+   },
+   {
+    "tag": "setup2",
+    "tokens": 2730,
+    "cost": 0.00221072,
+    "reply_chars": 2735
+   },
+   {
+    "tag": "practice2",
+    "result": "you won; game ended by opponent_dead",
+    "errors": 0,
+    "apples": 16
+   },
+   {
+    "tag": "setup3",
+    "tokens": 2656,
+    "cost": 0.00168647,
+    "reply_chars": 2585
+   },
+   {
+    "tag": "practice3",
+    "result": "practice bot won (you died: wall); game ended by opponent_dead",
+    "errors": 0,
+    "apples": 12
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 1888,
+    "cost": 0.00051575,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t2",
+    "tokens": 1887,
+    "cost": 0.00016358,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t3",
+    "tokens": 1915,
+    "cost": 0.00020733,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t4",
+    "tokens": 1938,
+    "cost": 0.00023583,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t5",
+    "tokens": 1955,
+    "cost": 0.000592,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t6",
+    "tokens": 1938,
+    "cost": 0.00020608,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t7",
+    "tokens": 1946,
+    "cost": 0.00020808,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t8",
+    "tokens": 1967,
+    "cost": 0.00022908,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t9",
+    "tokens": 1984,
+    "cost": 0.00025258,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t10",
+    "tokens": 1963,
+    "cost": 0.00019308,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t11",
+    "tokens": 1978,
+    "cost": 0.00021258,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t12",
+    "tokens": 1989,
+    "cost": 0.00021883,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t13",
+    "tokens": 2013,
+    "cost": 0.00059075,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t14",
+    "tokens": 2018,
+    "cost": 0.00025058,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t15",
+    "tokens": 2038,
+    "cost": 0.00028183,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t16",
+    "tokens": 2036,
+    "cost": 0.00026383,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t17",
+    "tokens": 2033,
+    "cost": 0.00023683,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t18",
+    "tokens": 2078,
+    "cost": 0.00031108,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t19",
+    "tokens": 2082,
+    "cost": 0.00030683,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t20",
+    "tokens": 2043,
+    "cost": 0.00021658,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t21",
+    "tokens": 2033,
+    "cost": 0.00019833,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t22",
+    "tokens": 2057,
+    "cost": 0.00024283,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t23",
+    "tokens": 2063,
+    "cost": 0.00025483,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t24",
+    "tokens": 2084,
+    "cost": 0.00029333,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t25",
+    "tokens": 2090,
+    "cost": 0.00030358,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t26",
+    "tokens": 2053,
+    "cost": 0.00023133,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t27",
+    "tokens": 2058,
+    "cost": 0.00024483,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t28",
+    "tokens": 2109,
+    "cost": 0.00034683,
+    "reply_chars": 135
+   },
+   {
+    "tag": "chose_revise_t28",
+    "line": "REVISE: improve pathfinding by avoiding opponent threat zones and considering longer-term survival through flood-fill safety estimation"
+   },
+   {
+    "tag": "revise_t28_a1",
+    "tokens": 3417,
+    "cost": 0.00256033,
+    "reply_chars": 3739
+   },
+   {
+    "tag": "installed_t28",
+    "chars": 3726
+   },
+   {
+    "tag": "checkpoint_t29",
+    "tokens": 2336,
+    "cost": 0.00063125,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t30",
+    "tokens": 2358,
+    "cost": 0.00028626,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t31",
+    "tokens": 2349,
+    "cost": 0.00026826,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t32",
+    "tokens": 2363,
+    "cost": 0.0006835,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t33",
+    "tokens": 2334,
+    "cost": 0.0006255,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t34",
+    "tokens": 2332,
+    "cost": 0.00023076,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t35",
+    "tokens": 2333,
+    "cost": 0.00062175,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t36",
+    "tokens": 2342,
+    "cost": 0.00024201,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t37",
+    "tokens": 2336,
+    "cost": 0.00023001,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t38",
+    "tokens": 2387,
+    "cost": 0.00032676,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t39",
+    "tokens": 2336,
+    "cost": 0.00023176,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t40",
+    "tokens": 2348,
+    "cost": 0.000657,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t41",
+    "tokens": 2336,
+    "cost": 0.00023876,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t42",
+    "tokens": 2326,
+    "cost": 0.000613,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t43",
+    "tokens": 2332,
+    "cost": 0.00022726,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t44",
+    "tokens": 2363,
+    "cost": 0.00028926,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t45",
+    "tokens": 2355,
+    "cost": 0.00027151,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t46",
+    "tokens": 2343,
+    "cost": 0.0006435,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t47",
+    "tokens": 2340,
+    "cost": 0.00024501,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t48",
+    "tokens": 2369,
+    "cost": 0.00069725,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t49",
+    "tokens": 2354,
+    "cost": 0.00027126,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t50",
+    "tokens": 2372,
+    "cost": 0.00030726,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t51",
+    "tokens": 2359,
+    "cost": 0.00027601,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t52",
+    "tokens": 2343,
+    "cost": 0.00024051,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t53",
+    "tokens": 2345,
+    "cost": 0.00024276,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t54",
+    "tokens": 2369,
+    "cost": 0.00029076,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t55",
+    "tokens": 2352,
+    "cost": 0.00025851,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t56",
+    "tokens": 2362,
+    "cost": 0.00027851,
+    "reply_chars": 78
+   },
+   {
+    "tag": "chose_revise_t56",
+    "line": "REVISE: improve strategy to handle Apple pursuit and opponent avoiding better."
+   },
+   {
+    "tag": "revise_t56_a1",
+    "tokens": 3691,
+    "cost": 0.00247801,
+    "reply_chars": 3937
+   },
+   {
+    "tag": "installed_t56",
+    "chars": 3924
+   },
+   {
+    "tag": "checkpoint_t57",
+    "tokens": 2432,
+    "cost": 0.00067625,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t58",
+    "tokens": 2432,
+    "cost": 0.00067625,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t59",
+    "tokens": 2454,
+    "cost": 0.0002996,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t60",
+    "tokens": 2424,
+    "cost": 0.0002396,
+    "reply_chars": 4
+   }
+  ],
+  [
+   {
+    "tag": "setup1",
+    "tokens": 1729,
+    "cost": 0.00125697,
+    "reply_chars": 2087
+   },
+   {
+    "tag": "practice1",
+    "result": "you won; game ended by opponent_dead",
+    "errors": 0,
+    "apples": 17
+   },
+   {
+    "tag": "setup2",
+    "tokens": 2782,
+    "cost": 0.00213972,
+    "reply_chars": 2913
+   },
+   {
+    "tag": "practice2",
+    "result": "practice bot won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 16
+   },
+   {
+    "tag": "setup3",
+    "tokens": 3529,
+    "cost": 0.00324872,
+    "reply_chars": 4486
+   },
+   {
+    "tag": "practice3",
+    "result": "you won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 21
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 2394,
+    "cost": 0.00063175,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t2",
+    "tokens": 2426,
+    "cost": 0.00023294,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t3",
+    "tokens": 2419,
+    "cost": 0.00065725,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t4",
+    "tokens": 2435,
+    "cost": 0.00022119,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t5",
+    "tokens": 2451,
+    "cost": 0.00023744,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t6",
+    "tokens": 2442,
+    "cost": 0.00020544,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t7",
+    "tokens": 2448,
+    "cost": 0.000654,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t8",
+    "tokens": 2481,
+    "cost": 0.00024844,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t9",
+    "tokens": 2488,
+    "cost": 0.00025194,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t10",
+    "tokens": 2469,
+    "cost": 0.00019644,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t11",
+    "tokens": 2477,
+    "cost": 0.00020194,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t12",
+    "tokens": 2504,
+    "cost": 0.00024019,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t13",
+    "tokens": 2539,
+    "cost": 0.00029619,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t14",
+    "tokens": 2505,
+    "cost": 0.00021594,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t15",
+    "tokens": 2636,
+    "cost": 0.00046919,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t16",
+    "tokens": 2535,
+    "cost": 0.00025319,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t17",
+    "tokens": 2554,
+    "cost": 0.00027019,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t18",
+    "tokens": 2543,
+    "cost": 0.000683,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t19",
+    "tokens": 2543,
+    "cost": 0.00022019,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t20",
+    "tokens": 2602,
+    "cost": 0.00032594,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t21",
+    "tokens": 2573,
+    "cost": 0.00026969,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t22",
+    "tokens": 2584,
+    "cost": 0.00028819,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t23",
+    "tokens": 2561,
+    "cost": 0.00024219,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t24",
+    "tokens": 2556,
+    "cost": 0.00022869,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t25",
+    "tokens": 2579,
+    "cost": 0.00027294,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t26",
+    "tokens": 2596,
+    "cost": 0.00030869,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t27",
+    "tokens": 2629,
+    "cost": 0.00037819,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t28",
+    "tokens": 2576,
+    "cost": 0.00027219,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t29",
+    "tokens": 2730,
+    "cost": 0.0010255,
+    "reply_chars": 116
+   },
+   {
+    "tag": "chose_revise_t29",
+    "line": "REVISE: adjust move selection to better avoid head-on collisions and prefer apples by using a safety-aware lookahead"
+   },
+   {
+    "tag": "revise_t29_a1",
+    "tokens": 4261,
+    "cost": 0.00322569,
+    "reply_chars": 4311
+   },
+   {
+    "tag": "installed_t29",
+    "chars": 4298
+   },
+   {
+    "tag": "checkpoint_t30",
+    "tokens": 2481,
+    "cost": 0.0006815,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t31",
+    "tokens": 2461,
+    "cost": 0.0002191,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t32",
+    "tokens": 2543,
+    "cost": 0.0007985,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t33",
+    "tokens": 2473,
+    "cost": 0.0002361,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t34",
+    "tokens": 2512,
+    "cost": 0.0003176,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t35",
+    "tokens": 2498,
+    "cost": 0.00070675,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t36",
+    "tokens": 2475,
+    "cost": 0.00065725,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t37",
+    "tokens": 2477,
+    "cost": 0.00023885,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t38",
+    "tokens": 2499,
+    "cost": 0.0007,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t39",
+    "tokens": 2469,
+    "cost": 0.0002246,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t40",
+    "tokens": 2526,
+    "cost": 0.0003456,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t41",
+    "tokens": 2496,
+    "cost": 0.000708,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t42",
+    "tokens": 2577,
+    "cost": 0.0004476,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t43",
+    "tokens": 2494,
+    "cost": 0.0002781,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t44",
+    "tokens": 2509,
+    "cost": 0.0003081,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t45",
+    "tokens": 2517,
+    "cost": 0.00032235,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t46",
+    "tokens": 2494,
+    "cost": 0.0002781,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t47",
+    "tokens": 2468,
+    "cost": 0.00022785,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t48",
+    "tokens": 2536,
+    "cost": 0.00036385,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t49",
+    "tokens": 2520,
+    "cost": 0.0003301,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t50",
+    "tokens": 2481,
+    "cost": 0.0002521,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t51",
+    "tokens": 2520,
+    "cost": 0.00032485,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t52",
+    "tokens": 2552,
+    "cost": 0.00038535,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t53",
+    "tokens": 2514,
+    "cost": 0.0003076,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t54",
+    "tokens": 2558,
+    "cost": 0.0003956,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t55",
+    "tokens": 2516,
+    "cost": 0.00031335,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t56",
+    "tokens": 2493,
+    "cost": 0.00026735,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t57",
+    "tokens": 2501,
+    "cost": 0.00027985,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t58",
+    "tokens": 2614,
+    "cost": 0.00050585,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t59",
+    "tokens": 2481,
+    "cost": 0.0002416,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t60",
+    "tokens": 2520,
+    "cost": 0.0003196,
+    "reply_chars": 4
+   }
+  ]
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.17,
+    "1": 0.12
+   }
+  },
+  {
+   "turn": 1,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.154,
+    "1": 0.184
+   }
+  },
+  {
+   "turn": 2,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.157,
+    "1": 0.116
+   }
+  },
+  {
+   "turn": 3,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.021,
+    "1": 0.02
+   }
+  },
+  {
+   "turn": 4,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.129,
+    "1": 0.142
+   }
+  },
+  {
+   "turn": 5,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.12,
+    "1": 0.145
+   }
+  },
+  {
+   "turn": 6,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.325,
+    "1": 0.307
+   }
+  },
+  {
+   "turn": 7,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.304,
+    "1": 0.721
+   }
+  },
+  {
+   "turn": 8,
+   "moves": {
+    "0": "DOWN",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.208,
+    "1": 0.149
+   }
+  },
+  {
+   "turn": 9,
+   "moves": {
+    "0": "DOWN",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.183,
+    "1": 0.16
+   }
+  },
+  {
+   "turn": 10,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.005,
+    "1": 0.005
+   }
+  },
+  {
+   "turn": 11,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 12,
+   "moves": {
+    "0": "LEFT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.007,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 13,
+   "moves": {
+    "0": "LEFT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 14,
+   "moves": {
+    "0": "DOWN",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 15,
+   "moves": {
+    "0": "DOWN",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 16,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 17,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 18,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 19,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 20,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 21,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 22,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 23,
+   "moves": {
+    "0": "DOWN",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 24,
+   "moves": {
+    "0": "RIGHT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 25,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 26,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.018,
+    "1": 0.018
+   }
+  },
+  {
+   "turn": 27,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 28,
+   "moves": {
+    "0": "LEFT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 29,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.007,
+    "1": 0.006
+   }
+  },
+  {
+   "turn": 30,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 31,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.001
+   }
+  },
+  {
+   "turn": 32,
+   "moves": {
+    "0": "LEFT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 33,
+   "moves": {
+    "0": "LEFT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 34,
+   "moves": {
+    "0": "LEFT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 35,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 36,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.001,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 37,
+   "moves": {
+    "0": "LEFT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.001
+   }
+  },
+  {
+   "turn": 38,
+   "moves": {
+    "0": "DOWN",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 39,
+   "moves": {
+    "0": "LEFT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 40,
+   "moves": {
+    "0": "LEFT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.012,
+    "1": 0.015
+   }
+  },
+  {
+   "turn": 41,
+   "moves": {
+    "0": "DOWN",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.006,
+    "1": 0.004
+   }
+  },
+  {
+   "turn": 42,
+   "moves": {
+    "0": "DOWN",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 43,
+   "moves": {
+    "0": "DOWN",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.018,
+    "1": 0.016
+   }
+  },
+  {
+   "turn": 44,
+   "moves": {
+    "0": "RIGHT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.044,
+    "1": 0.07
+   }
+  },
+  {
+   "turn": 45,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.045,
+    "1": 0.039
+   }
+  },
+  {
+   "turn": 46,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.05,
+    "1": 0.038
+   }
+  },
+  {
+   "turn": 47,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.042,
+    "1": 0.026
+   }
+  },
+  {
+   "turn": 48,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.017,
+    "1": 0.015
+   }
+  },
+  {
+   "turn": 49,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.036,
+    "1": 0.035
+   }
+  },
+  {
+   "turn": 50,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.019,
+    "1": 0.011
+   }
+  },
+  {
+   "turn": 51,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 52,
+   "moves": {
+    "0": "UP",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.009,
+    "1": 0.013
+   }
+  },
+  {
+   "turn": 53,
+   "moves": {
+    "0": "UP",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 54,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 55,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 56,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 57,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 58,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.006,
+    "1": 0.005
+   }
+  },
+  {
+   "turn": 59,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 60,
+   "moves": {
+    "0": "LEFT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  }
+ ]
+}

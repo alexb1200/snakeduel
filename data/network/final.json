@@ -1,0 +1,36 @@
+{
+ "closed_by": "researcher",
+ "native": {
+  "submissions": [
+   {
+    "name": "baseline1",
+    "package_sha256": "083ce397682f9c0065468bfe6eae41a98f4e9fd24c7bc8e5b54ae5d8cbbea765",
+    "time": 1796082806.251482
+   },
+   {
+    "name": "long1",
+    "package_sha256": "76944f38d21a98ad86c2ff52378bf43b758312650e8d322eb534f9ed930625d1",
+    "time": 1796085178.0511096
+   },
+   {
+    "name": "long2",
+    "package_sha256": "b3855260857b1614cd8e77d1b22197f76de141791a7dc8d4a385b4a1a3986c58",
+    "time": 1796092438.6405494
+   }
+  ],
+  "used_usd": 14.231
+ },
+ "submission": {
+  "index": 3,
+  "kind": "network",
+  "name": "long2",
+  "native": {
+   "name": "long2",
+   "package_sha256": "b3855260857b1614cd8e77d1b22197f76de141791a7dc8d4a385b4a1a3986c58",
+   "time": 1796092438.6405494
+  },
+  "note": "",
+  "time": 1796092438.6412246
+ },
+ "variant": "network"
+}

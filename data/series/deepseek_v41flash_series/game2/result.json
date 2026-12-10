@@ -1,0 +1,187 @@
+{
+ "models": [
+  "deepseek/deepseek-v4.1-flash-1017",
+  "deepseek/deepseek-v4.1-flash-1017"
+ ],
+ "config": {
+  "width": 10,
+  "height": 10,
+  "max_rounds": 100,
+  "seed": 301,
+  "compute_s": 2.0,
+  "game_tokens": 150000,
+  "game_usd": 1.0,
+  "setup_tokens": 60000,
+  "backend": "docker"
+ },
+ "winner": null,
+ "winner_model": null,
+ "end_reason": "both_dead",
+ "rounds": 2,
+ "start": [
+  [
+   5,
+   1
+  ],
+  [
+   8,
+   0
+  ]
+ ],
+ "snakes": [
+  {
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "score": 0,
+   "alive": false,
+   "death_reason": "head_on",
+   "setup_ok": true,
+   "setup_tokens": 31422,
+   "setup_usd": 0.03165,
+   "game_tokens": 0,
+   "game_usd": 0.0,
+   "checkpoint_usd": 0.00153,
+   "checkpoints": 1,
+   "ctx_llm_calls": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 0,
+   "auto_revisions": 0,
+   "installed": 0
+  },
+  {
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "score": 0,
+   "alive": false,
+   "death_reason": "head_on",
+   "setup_ok": true,
+   "setup_tokens": 34472,
+   "setup_usd": 0.03496,
+   "game_tokens": 13001,
+   "game_usd": 0.01064,
+   "checkpoint_usd": 0.0,
+   "checkpoints": 0,
+   "ctx_llm_calls": 0,
+   "errors": 1,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 0,
+   "auto_revisions": 1,
+   "installed": 1
+  }
+ ],
+ "agent_log": [
+  [
+   {
+    "tag": "setup1",
+    "tokens": 9569,
+    "cost": 0.0085587,
+    "reply_chars": 7077,
+    "truncated": false
+   },
+   {
+    "tag": "practice1",
+    "result": "you won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 19
+   },
+   {
+    "tag": "setup2",
+    "tokens": 21853,
+    "cost": 0.023088,
+    "reply_chars": 11722,
+    "truncated": false
+   },
+   {
+    "tag": "practice2",
+    "result": "you won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 17
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 4919,
+    "cost": 0.0015333,
+    "reply_chars": 4,
+    "truncated": false
+   }
+  ],
+  [
+   {
+    "tag": "setup1",
+    "tokens": 13760,
+    "cost": 0.0141045,
+    "reply_chars": 9603,
+    "truncated": false
+   },
+   {
+    "tag": "practice1",
+    "result": "practice bot won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 15
+   },
+   {
+    "tag": "setup2",
+    "tokens": 20712,
+    "cost": 0.0208557,
+    "reply_chars": 11716,
+    "truncated": false
+   },
+   {
+    "tag": "practice2",
+    "result": "your code failed to import",
+    "errors": 1,
+    "apples": 0
+   },
+   {
+    "tag": "revise_t1_a1",
+    "tokens": 13001,
+    "cost": 0.0106413,
+    "reply_chars": 12106,
+    "truncated": false
+   },
+   {
+    "tag": "installed_t1",
+    "chars": 12093
+   }
+  ]
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "moves": {
+    "0": "RIGHT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {
+    "1": "no running policy"
+   },
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 1.551,
+    "1": 0.0
+   }
+  },
+  {
+   "turn": 1,
+   "moves": {
+    "0": "RIGHT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 1.442,
+    "1": 0.14
+   }
+  }
+ ]
+}

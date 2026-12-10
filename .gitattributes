@@ -1,0 +1,3 @@
+# Data is published byte for byte: the network package's sha256 covers every file, and line-ending
+# conversion on checkout would change it.
+data/** -text

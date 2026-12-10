@@ -1,0 +1,1593 @@
+{
+ "models": [
+  "openai/gpt-5.1-codex-mini",
+  "openai/gpt-5.1-codex-mini"
+ ],
+ "config": {
+  "width": 10,
+  "height": 10,
+  "max_rounds": 100,
+  "seed": 107,
+  "compute_s": 2.0,
+  "game_tokens": 150000,
+  "game_usd": 0.25,
+  "setup_tokens": 60000,
+  "backend": "docker"
+ },
+ "winner": 1,
+ "winner_model": "openai/gpt-5.1-codex-mini",
+ "end_reason": "opponent_dead",
+ "rounds": 48,
+ "snakes": [
+  {
+   "model": "openai/gpt-5.1-codex-mini",
+   "score": 12,
+   "alive": false,
+   "death_reason": "self",
+   "setup_ok": true,
+   "setup_tokens": 7531,
+   "setup_usd": 0.00604,
+   "game_tokens": 0,
+   "game_usd": 0.0,
+   "checkpoint_usd": 0.01391,
+   "checkpoints": 47,
+   "ctx_llm_calls": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 0,
+   "auto_revisions": 0,
+   "installed": 0
+  },
+  {
+   "model": "openai/gpt-5.1-codex-mini",
+   "score": 6,
+   "alive": true,
+   "death_reason": null,
+   "setup_ok": true,
+   "setup_tokens": 8553,
+   "setup_usd": 0.00725,
+   "game_tokens": 21999,
+   "game_usd": 0.01696,
+   "checkpoint_usd": 0.02141,
+   "checkpoints": 47,
+   "ctx_llm_calls": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 5,
+   "auto_revisions": 0,
+   "installed": 5
+  }
+ ],
+ "agent_log": [
+  [
+   {
+    "tag": "setup1",
+    "tokens": 1712,
+    "cost": 0.00122297,
+    "reply_chars": 1808
+   },
+   {
+    "tag": "practice1",
+    "result": "practice bot won (you died: self); game ended by opponent_dead",
+    "errors": 0,
+    "apples": 6
+   },
+   {
+    "tag": "setup2",
+    "tokens": 2808,
+    "cost": 0.00235447,
+    "reply_chars": 2477
+   },
+   {
+    "tag": "practice2",
+    "result": "practice bot won (you died: body); game ended by opponent_dead",
+    "errors": 0,
+    "apples": 5
+   },
+   {
+    "tag": "setup3",
+    "tokens": 3011,
+    "cost": 0.00246647,
+    "reply_chars": 3341
+   },
+   {
+    "tag": "practice3",
+    "result": "draw; game ended by max_rounds",
+    "errors": 0,
+    "apples": 14
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 2081,
+    "cost": 0.0005605,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t2",
+    "tokens": 2100,
+    "cost": 0.00058275,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t3",
+    "tokens": 2099,
+    "cost": 0.00017251,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t4",
+    "tokens": 2125,
+    "cost": 0.0006065,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t5",
+    "tokens": 2118,
+    "cost": 0.00057325,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t6",
+    "tokens": 2130,
+    "cost": 0.00019076,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t7",
+    "tokens": 2132,
+    "cost": 0.00018076,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t8",
+    "tokens": 2176,
+    "cost": 0.00024951,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t9",
+    "tokens": 2202,
+    "cost": 0.0006835,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t10",
+    "tokens": 2166,
+    "cost": 0.00019976,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t11",
+    "tokens": 2181,
+    "cost": 0.00021051,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t12",
+    "tokens": 2174,
+    "cost": 0.00018076,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t13",
+    "tokens": 2187,
+    "cost": 0.0005905,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t14",
+    "tokens": 2263,
+    "cost": 0.00033601,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t15",
+    "tokens": 2219,
+    "cost": 0.00023926,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t16",
+    "tokens": 2255,
+    "cost": 0.00029376,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t17",
+    "tokens": 2221,
+    "cost": 0.00020651,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t18",
+    "tokens": 2235,
+    "cost": 0.00022051,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t19",
+    "tokens": 2258,
+    "cost": 0.00025251,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t20",
+    "tokens": 2272,
+    "cost": 0.00026476,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t21",
+    "tokens": 2250,
+    "cost": 0.00022251,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t22",
+    "tokens": 2243,
+    "cost": 0.00020851,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t23",
+    "tokens": 2270,
+    "cost": 0.00026076,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t24",
+    "tokens": 2310,
+    "cost": 0.00073325,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t25",
+    "tokens": 2252,
+    "cost": 0.00022476,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t26",
+    "tokens": 2251,
+    "cost": 0.00022976,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t27",
+    "tokens": 2251,
+    "cost": 0.00022626,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t28",
+    "tokens": 2256,
+    "cost": 0.00023801,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t29",
+    "tokens": 2251,
+    "cost": 0.00022451,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t30",
+    "tokens": 2251,
+    "cost": 0.00022801,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t31",
+    "tokens": 2260,
+    "cost": 0.00024776,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t32",
+    "tokens": 2267,
+    "cost": 0.00026001,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t33",
+    "tokens": 2258,
+    "cost": 0.00023501,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t34",
+    "tokens": 2290,
+    "cost": 0.00029901,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t35",
+    "tokens": 2279,
+    "cost": 0.00027176,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t36",
+    "tokens": 2242,
+    "cost": 0.00020476,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t37",
+    "tokens": 2255,
+    "cost": 0.00022901,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t38",
+    "tokens": 2245,
+    "cost": 0.00020551,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t39",
+    "tokens": 2287,
+    "cost": 0.00028776,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t40",
+    "tokens": 2269,
+    "cost": 0.00025001,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t41",
+    "tokens": 2277,
+    "cost": 0.00026601,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t42",
+    "tokens": 2299,
+    "cost": 0.00030826,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t43",
+    "tokens": 2294,
+    "cost": 0.00029826,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t44",
+    "tokens": 2260,
+    "cost": 0.00023376,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t45",
+    "tokens": 2268,
+    "cost": 0.00025151,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t46",
+    "tokens": 2238,
+    "cost": 0.00019151,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t47",
+    "tokens": 2282,
+    "cost": 0.00028126,
+    "reply_chars": 4
+   }
+  ],
+  [
+   {
+    "tag": "setup1",
+    "tokens": 1698,
+    "cost": 0.00119497,
+    "reply_chars": 2072
+   },
+   {
+    "tag": "practice1",
+    "result": "practice bot won (you died: head_on); game ended by both_dead",
+    "errors": 0,
+    "apples": 0
+   },
+   {
+    "tag": "setup2",
+    "tokens": 3292,
+    "cost": 0.00325772,
+    "reply_chars": 4311
+   },
+   {
+    "tag": "practice2",
+    "result": "practice bot won (you died: head_on); game ended by both_dead",
+    "errors": 0,
+    "apples": 4
+   },
+   {
+    "tag": "setup3",
+    "tokens": 3563,
+    "cost": 0.00279697,
+    "reply_chars": 3898
+   },
+   {
+    "tag": "practice3",
+    "result": "practice bot won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 14
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 2213,
+    "cost": 0.00059,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t2",
+    "tokens": 2216,
+    "cost": 0.00015785,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t3",
+    "tokens": 2231,
+    "cost": 0.00059625,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t4",
+    "tokens": 2261,
+    "cost": 0.0002216,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t5",
+    "tokens": 2308,
+    "cost": 0.00029635,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t6",
+    "tokens": 2264,
+    "cost": 0.0001961,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t7",
+    "tokens": 2267,
+    "cost": 0.0001881,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t8",
+    "tokens": 2286,
+    "cost": 0.00020685,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t9",
+    "tokens": 2302,
+    "cost": 0.000649,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t10",
+    "tokens": 2285,
+    "cost": 0.0001751,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t11",
+    "tokens": 2330,
+    "cost": 0.00024585,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t12",
+    "tokens": 2320,
+    "cost": 0.0006325,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t13",
+    "tokens": 2325,
+    "cost": 0.000632,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t14",
+    "tokens": 2342,
+    "cost": 0.00023135,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t15",
+    "tokens": 2342,
+    "cost": 0.0002226,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t16",
+    "tokens": 2354,
+    "cost": 0.0002291,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t17",
+    "tokens": 2394,
+    "cost": 0.00028985,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t18",
+    "tokens": 2427,
+    "cost": 0.00034185,
+    "reply_chars": 209
+   },
+   {
+    "tag": "chose_revise_t18",
+    "line": "REVISE: Improve heuristic for navigating to apples by considering opponent reachability and available space more reliably, especially to avoid collisions near heads and to better account for opponent blocking."
+   },
+   {
+    "tag": "revise_t18_a1",
+    "tokens": 3985,
+    "cost": 0.00308335,
+    "reply_chars": 4564
+   },
+   {
+    "tag": "installed_t18",
+    "chars": 4551
+   },
+   {
+    "tag": "checkpoint_t19",
+    "tokens": 2578,
+    "cost": 0.00071975,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t20",
+    "tokens": 2658,
+    "cost": 0.00041344,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t21",
+    "tokens": 2642,
+    "cost": 0.00083375,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t22",
+    "tokens": 2617,
+    "cost": 0.00033319,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t23",
+    "tokens": 2606,
+    "cost": 0.00030944,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t24",
+    "tokens": 2566,
+    "cost": 0.00022769,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t25",
+    "tokens": 2604,
+    "cost": 0.00030544,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t26",
+    "tokens": 2629,
+    "cost": 0.00036244,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t27",
+    "tokens": 2585,
+    "cost": 0.0007215,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t28",
+    "tokens": 2630,
+    "cost": 0.00036269,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t29",
+    "tokens": 2788,
+    "cost": 0.00067519,
+    "reply_chars": 94
+   },
+   {
+    "tag": "chose_revise_t29",
+    "line": "REVISE: adjust scoring to prioritize apples more aggressively and improve survival heuristics."
+   },
+   {
+    "tag": "revise_t29_a1",
+    "tokens": 4195,
+    "cost": 0.00311819,
+    "reply_chars": 4563
+   },
+   {
+    "tag": "installed_t29",
+    "chars": 4550
+   },
+   {
+    "tag": "checkpoint_t30",
+    "tokens": 2687,
+    "cost": 0.0008695,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t31",
+    "tokens": 2697,
+    "cost": 0.00044069,
+    "reply_chars": 105
+   },
+   {
+    "tag": "chose_revise_t31",
+    "line": "REVISE: Improve path planning and survival heuristics to better chase apples and avoid opponent conflicts"
+   },
+   {
+    "tag": "revise_t31_a1",
+    "tokens": 4417,
+    "cost": 0.00350444,
+    "reply_chars": 5113
+   },
+   {
+    "tag": "installed_t31",
+    "chars": 5100
+   },
+   {
+    "tag": "checkpoint_t32",
+    "tokens": 2743,
+    "cost": 0.0007855,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t33",
+    "tokens": 2755,
+    "cost": 0.0008025,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t34",
+    "tokens": 2766,
+    "cost": 0.0008245,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t35",
+    "tokens": 2734,
+    "cost": 0.00027653,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t36",
+    "tokens": 2727,
+    "cost": 0.00074825,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t37",
+    "tokens": 2719,
+    "cost": 0.00025178,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t38",
+    "tokens": 2817,
+    "cost": 0.00044428,
+    "reply_chars": 116
+   },
+   {
+    "tag": "chose_revise_t38",
+    "line": "REVISE: Improve move evaluation to better chase apples and avoid opponent by enhancing area and danger calculations."
+   },
+   {
+    "tag": "revise_t38_a1",
+    "tokens": 4566,
+    "cost": 0.00354328,
+    "reply_chars": 5768
+   },
+   {
+    "tag": "installed_t38",
+    "chars": 5755
+   },
+   {
+    "tag": "checkpoint_t39",
+    "tokens": 2924,
+    "cost": 0.000829,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t40",
+    "tokens": 2933,
+    "cost": 0.00031021,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t41",
+    "tokens": 2921,
+    "cost": 0.00028621,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t42",
+    "tokens": 2913,
+    "cost": 0.0008035,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t43",
+    "tokens": 2892,
+    "cost": 0.00022646,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t44",
+    "tokens": 3022,
+    "cost": 0.00048996,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t45",
+    "tokens": 2988,
+    "cost": 0.00042371,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t46",
+    "tokens": 2911,
+    "cost": 0.00026971,
+    "reply_chars": 77
+   },
+   {
+    "tag": "chose_revise_t46",
+    "line": "REVISE: Improve strategy to focus on survival and closing gap with opponent,\u8c28"
+   },
+   {
+    "tag": "revise_t46_a1",
+    "tokens": 4836,
+    "cost": 0.00371196,
+    "reply_chars": 5433
+   },
+   {
+    "tag": "installed_t46",
+    "chars": 5420
+   },
+   {
+    "tag": "checkpoint_t47",
+    "tokens": 2923,
+    "cost": 0.0009565,
+    "reply_chars": 4
+   }
+  ]
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.051,
+    "1": 0.062
+   }
+  },
+  {
+   "turn": 1,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.019,
+    "1": 0.019
+   }
+  },
+  {
+   "turn": 2,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.088,
+    "1": 0.077
+   }
+  },
+  {
+   "turn": 3,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.064,
+    "1": 0.081
+   }
+  },
+  {
+   "turn": 4,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.138,
+    "1": 0.106
+   }
+  },
+  {
+   "turn": 5,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.149,
+    "1": 0.219
+   }
+  },
+  {
+   "turn": 6,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.109,
+    "1": 0.141
+   }
+  },
+  {
+   "turn": 7,
+   "moves": {
+    "0": "LEFT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.089,
+    "1": 0.128
+   }
+  },
+  {
+   "turn": 8,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.125,
+    "1": 0.127
+   }
+  },
+  {
+   "turn": 9,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.155,
+    "1": 0.172
+   }
+  },
+  {
+   "turn": 10,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.017,
+    "1": 0.022
+   }
+  },
+  {
+   "turn": 11,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.022,
+    "1": 0.012
+   }
+  },
+  {
+   "turn": 12,
+   "moves": {
+    "0": "LEFT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.007,
+    "1": 0.009
+   }
+  },
+  {
+   "turn": 13,
+   "moves": {
+    "0": "LEFT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.005,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 14,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.04,
+    "1": 0.023
+   }
+  },
+  {
+   "turn": 15,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 16,
+   "moves": {
+    "0": "LEFT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.009,
+    "1": 0.031
+   }
+  },
+  {
+   "turn": 17,
+   "moves": {
+    "0": "LEFT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.012,
+    "1": 0.011
+   }
+  },
+  {
+   "turn": 18,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.01,
+    "1": 0.01
+   }
+  },
+  {
+   "turn": 19,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.032,
+    "1": 0.015
+   }
+  },
+  {
+   "turn": 20,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.007,
+    "1": 0.007
+   }
+  },
+  {
+   "turn": 21,
+   "moves": {
+    "0": "LEFT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.042,
+    "1": 0.023
+   }
+  },
+  {
+   "turn": 22,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.025,
+    "1": 0.016
+   }
+  },
+  {
+   "turn": 23,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.004
+   }
+  },
+  {
+   "turn": 24,
+   "moves": {
+    "0": "RIGHT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.013,
+    "1": 0.011
+   }
+  },
+  {
+   "turn": 25,
+   "moves": {
+    "0": "UP",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.027,
+    "1": 0.027
+   }
+  },
+  {
+   "turn": 26,
+   "moves": {
+    "0": "RIGHT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.083,
+    "1": 0.055
+   }
+  },
+  {
+   "turn": 27,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.077,
+    "1": 0.095
+   }
+  },
+  {
+   "turn": 28,
+   "moves": {
+    "0": "RIGHT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.042,
+    "1": 0.036
+   }
+  },
+  {
+   "turn": 29,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.152,
+    "1": 0.139
+   }
+  },
+  {
+   "turn": 30,
+   "moves": {
+    "0": "DOWN",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.282,
+    "1": 0.337
+   }
+  },
+  {
+   "turn": 31,
+   "moves": {
+    "0": "DOWN",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.035,
+    "1": 0.026
+   }
+  },
+  {
+   "turn": 32,
+   "moves": {
+    "0": "LEFT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.027,
+    "1": 0.034
+   }
+  },
+  {
+   "turn": 33,
+   "moves": {
+    "0": "DOWN",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.017,
+    "1": 0.013
+   }
+  },
+  {
+   "turn": 34,
+   "moves": {
+    "0": "LEFT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.009,
+    "1": 0.006
+   }
+  },
+  {
+   "turn": 35,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.005,
+    "1": 0.005
+   }
+  },
+  {
+   "turn": 36,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.032,
+    "1": 0.031
+   }
+  },
+  {
+   "turn": 37,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.006,
+    "1": 0.006
+   }
+  },
+  {
+   "turn": 38,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.006,
+    "1": 0.004
+   }
+  },
+  {
+   "turn": 39,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.027,
+    "1": 0.018
+   }
+  },
+  {
+   "turn": 40,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.007,
+    "1": 0.004
+   }
+  },
+  {
+   "turn": 41,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 42,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 43,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.011,
+    "1": 0.011
+   }
+  },
+  {
+   "turn": 44,
+   "moves": {
+    "0": "LEFT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.023,
+    "1": 0.014
+   }
+  },
+  {
+   "turn": 45,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.009,
+    "1": 0.006
+   }
+  },
+  {
+   "turn": 46,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.038,
+    "1": 0.055
+   }
+  },
+  {
+   "turn": 47,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.055,
+    "1": 0.045
+   }
+  }
+ ]
+}

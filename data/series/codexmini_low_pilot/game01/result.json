@@ -1,0 +1,566 @@
+{
+ "models": [
+  "openai/gpt-5.1-codex-mini",
+  "openai/gpt-5.1-codex-mini"
+ ],
+ "config": {
+  "width": 10,
+  "height": 10,
+  "max_rounds": 100,
+  "seed": 100,
+  "compute_s": 2.0,
+  "game_tokens": 150000,
+  "game_usd": 0.25,
+  "setup_tokens": 60000,
+  "backend": "docker"
+ },
+ "winner": 0,
+ "winner_model": "openai/gpt-5.1-codex-mini",
+ "end_reason": "opponent_dead",
+ "rounds": 15,
+ "snakes": [
+  {
+   "model": "openai/gpt-5.1-codex-mini",
+   "score": 4,
+   "alive": true,
+   "death_reason": null,
+   "setup_ok": true,
+   "setup_tokens": 8609,
+   "setup_usd": 0.00744,
+   "game_tokens": 0,
+   "game_usd": 0.0,
+   "checkpoint_usd": 0.00437,
+   "checkpoints": 14,
+   "ctx_llm_calls": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 0,
+   "auto_revisions": 0,
+   "installed": 0
+  },
+  {
+   "model": "openai/gpt-5.1-codex-mini",
+   "score": 2,
+   "alive": false,
+   "death_reason": "wall",
+   "setup_ok": true,
+   "setup_tokens": 9015,
+   "setup_usd": 0.00845,
+   "game_tokens": 0,
+   "game_usd": 0.0,
+   "checkpoint_usd": 0.00504,
+   "checkpoints": 14,
+   "ctx_llm_calls": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 0,
+   "auto_revisions": 0,
+   "installed": 0
+  }
+ ],
+ "agent_log": [
+  [
+   {
+    "tag": "setup1",
+    "tokens": 2043,
+    "cost": 0.00188497,
+    "reply_chars": 3152
+   },
+   {
+    "tag": "practice1",
+    "result": "you won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 17
+   },
+   {
+    "tag": "setup2",
+    "tokens": 3056,
+    "cost": 0.0025945,
+    "reply_chars": 3618
+   },
+   {
+    "tag": "practice2",
+    "result": "you won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 16
+   },
+   {
+    "tag": "setup3",
+    "tokens": 3510,
+    "cost": 0.00296222,
+    "reply_chars": 4433
+   },
+   {
+    "tag": "practice3",
+    "result": "you won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 15
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 2367,
+    "cost": 0.00062675,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t2",
+    "tokens": 2378,
+    "cost": 0.00063475,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t3",
+    "tokens": 2390,
+    "cost": 0.0006465,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t4",
+    "tokens": 2410,
+    "cost": 0.00022194,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t5",
+    "tokens": 2400,
+    "cost": 0.00018794,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t6",
+    "tokens": 2454,
+    "cost": 0.00027669,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t7",
+    "tokens": 2420,
+    "cost": 0.00019469,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t8",
+    "tokens": 2426,
+    "cost": 0.00019444,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t9",
+    "tokens": 2435,
+    "cost": 0.00020019,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t10",
+    "tokens": 2467,
+    "cost": 0.00024844,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t11",
+    "tokens": 2469,
+    "cost": 0.00024019,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t12",
+    "tokens": 2464,
+    "cost": 0.00021269,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t13",
+    "tokens": 2482,
+    "cost": 0.00022944,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t14",
+    "tokens": 2502,
+    "cost": 0.00025369,
+    "reply_chars": 4
+   }
+  ],
+  [
+   {
+    "tag": "setup1",
+    "tokens": 2200,
+    "cost": 0.00219897,
+    "reply_chars": 2446
+   },
+   {
+    "tag": "practice1",
+    "result": "practice bot won (you died: wall); game ended by opponent_dead",
+    "errors": 0,
+    "apples": 22
+   },
+   {
+    "tag": "setup2",
+    "tokens": 3378,
+    "cost": 0.00347475,
+    "reply_chars": 4013
+   },
+   {
+    "tag": "practice2",
+    "result": "draw; game ended by max_rounds",
+    "errors": 0,
+    "apples": 0
+   },
+   {
+    "tag": "setup3",
+    "tokens": 3437,
+    "cost": 0.00277247,
+    "reply_chars": 3852
+   },
+   {
+    "tag": "practice3",
+    "result": "you won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 18
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 2178,
+    "cost": 0.00058825,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t2",
+    "tokens": 2197,
+    "cost": 0.00021801,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t3",
+    "tokens": 2190,
+    "cost": 0.000586,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t4",
+    "tokens": 2225,
+    "cost": 0.00024776,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t5",
+    "tokens": 2209,
+    "cost": 0.000596,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t6",
+    "tokens": 2220,
+    "cost": 0.00059875,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t7",
+    "tokens": 2219,
+    "cost": 0.00018851,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t8",
+    "tokens": 2248,
+    "cost": 0.00023426,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t9",
+    "tokens": 2249,
+    "cost": 0.00022401,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t10",
+    "tokens": 2245,
+    "cost": 0.00020026,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t11",
+    "tokens": 2256,
+    "cost": 0.00021001,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t12",
+    "tokens": 2281,
+    "cost": 0.00024251,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t13",
+    "tokens": 2294,
+    "cost": 0.00024926,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t14",
+    "tokens": 2307,
+    "cost": 0.00065375,
+    "reply_chars": 4
+   }
+  ]
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "moves": {
+    "0": "DOWN",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 1,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 2,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 3,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 4,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 5,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 6,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 7,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 8,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 9,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 10,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 11,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 12,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 13,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 14,
+   "moves": {
+    "0": "UP",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  }
+ ]
+}

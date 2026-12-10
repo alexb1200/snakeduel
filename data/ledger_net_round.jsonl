@@ -1,0 +1,4 @@
+{"t": 1796138567.6518683, "model": "deepseek/deepseek-v4.1-flash-1017", "tag": "setup1", "provider": "Google", "prompt_tokens": 11952, "completion_tokens": 8475, "cached_tokens": 0, "reasoning_tokens": 4370, "cost_usd": 0.0137556}
+{"t": 1796138631.7935045, "model": "deepseek/deepseek-v4.1-flash-1017", "tag": "setup2", "provider": "Google", "prompt_tokens": 5412, "completion_tokens": 4856, "cached_tokens": 0, "reasoning_tokens": 850, "cost_usd": 0.0074508}
+{"t": 1796138653.6245596, "model": "deepseek/deepseek-v4.1-flash-1017", "tag": "setup1", "provider": "Google", "prompt_tokens": 13563, "completion_tokens": 22706, "cached_tokens": 0, "reasoning_tokens": 20097, "cost_usd": 0.0313161}
+{"t": 1796138700.7613504, "model": "deepseek/deepseek-v4.1-flash-1017", "tag": "setup2", "provider": "Google", "prompt_tokens": 3273, "completion_tokens": 7451, "cached_tokens": 0, "reasoning_tokens": 5471, "cost_usd": 0.0099231}

@@ -1,0 +1,28 @@
+[
+ {
+  "tag": "setup1",
+  "tokens": 15274,
+  "cost": 0.0095457,
+  "reply_chars": 12982,
+  "truncated": false
+ },
+ {
+  "tag": "practice1",
+  "result": "you won (you died: head_on); game ended by both_dead",
+  "errors": 0,
+  "apples": 5
+ },
+ {
+  "tag": "setup2",
+  "tokens": 13887,
+  "cost": 0.0118935,
+  "reply_chars": 15155,
+  "truncated": false
+ },
+ {
+  "tag": "practice2",
+  "result": "you won (you died: head_on); game ended by both_dead",
+  "errors": 0,
+  "apples": 16
+ }
+]

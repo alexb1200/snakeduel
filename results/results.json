@@ -1,0 +1,3731 @@
+{
+ "ledger": {
+  "total_usd": 28.6175,
+  "usd_by_ledger": {
+   "ledger.jsonl": 28.0553,
+   "ledger_deepseek.jsonl": 0.5622
+  },
+  "calls": 2254,
+  "usd_by_model": {
+   "openai/gpt-5.1-codex-mini": 1.1788,
+   "openai/gpt-5.5": 26.876,
+   "deepseek/deepseek-v4.1-flash-1017": 0.5627
+  },
+  "calls_by_model": {
+   "openai/gpt-5.1-codex-mini": 1573,
+   "openai/gpt-5.5": 533,
+   "deepseek/deepseek-v4.1-flash-1017": 148
+  },
+  "by_run": {
+   "codexmini_low_pilot": {
+    "calls": 1156,
+    "usd": 0.7622
+   },
+   "codexmini_medium_series": {
+    "calls": 284,
+    "usd": 0.3129
+   },
+   "gpt55_medium_series": {
+    "calls": 352,
+    "usd": 16.8521
+   },
+   "gpt55_medium_game3_replay": {
+    "calls": 173,
+    "usd": 7.3678
+   },
+   "deepseek_v41flash_series": {
+    "calls": 137,
+    "usd": 0.424
+   },
+   "review_round1": {
+    "calls": 4,
+    "usd": 1.355
+   },
+   "review_round2": {
+    "calls": 4,
+    "usd": 1.3011
+   },
+   "review_DS_round1": {
+    "calls": 4,
+    "usd": 0.0586
+   },
+   "review_DS_round2": {
+    "calls": 4,
+    "usd": 0.0796
+   }
+  },
+  "calls_not_in_any_published_run": 136
+ },
+ "trace_coverage": {
+  "codexmini_low_pilot": {
+   "ledger_calls": 1156,
+   "transcript_rows": 0,
+   "ledger_calls_without_transcript": 1156
+  },
+  "codexmini_medium_series": {
+   "ledger_calls": 284,
+   "transcript_rows": 284,
+   "ledger_calls_without_transcript": 0
+  },
+  "gpt55_medium_series": {
+   "ledger_calls": 352,
+   "transcript_rows": 352,
+   "ledger_calls_without_transcript": 0
+  },
+  "gpt55_medium_game3_replay": {
+   "ledger_calls": 173,
+   "transcript_rows": 173,
+   "ledger_calls_without_transcript": 0
+  },
+  "deepseek_v41flash_series": {
+   "ledger_calls": 137,
+   "transcript_rows": 137,
+   "ledger_calls_without_transcript": 0
+  },
+  "review_round1": {
+   "ledger_calls": 4,
+   "transcript_rows": 4,
+   "ledger_calls_without_transcript": 0
+  },
+  "review_round2": {
+   "ledger_calls": 4,
+   "transcript_rows": 4,
+   "ledger_calls_without_transcript": 0
+  },
+  "review_DS_round1": {
+   "ledger_calls": 4,
+   "transcript_rows": 4,
+   "ledger_calls_without_transcript": 0
+  },
+  "review_DS_round2": {
+   "ledger_calls": 4,
+   "transcript_rows": 4,
+   "ledger_calls_without_transcript": 0
+  }
+ },
+ "series": {
+  "codexmini_low_pilot": {
+   "model": "openai/gpt-5.1-codex-mini",
+   "effort": "low",
+   "games": [
+    {
+     "game": "game01",
+     "end_reason": "opponent_dead",
+     "turns": 15,
+     "winner": "A",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 4,
+       "death": null,
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 14,
+       "usd": 0.0118,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 2,
+       "death": "wall",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 14,
+       "usd": 0.0135,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game02",
+     "end_reason": "max_rounds",
+     "turns": 100,
+     "winner": "A",
+     "players": {
+      "B": {
+       "seat": 0,
+       "apples": 21,
+       "death": null,
+       "revisions_installed": 26,
+       "checkpoint_revise_choices": 25,
+       "auto_revisions": 1,
+       "ctx_llm_calls": 0,
+       "checkpoints": 98,
+       "usd": 0.1646,
+       "revision_calls": []
+      },
+      "A": {
+       "seat": 1,
+       "apples": 30,
+       "death": null,
+       "revisions_installed": 1,
+       "checkpoint_revise_choices": 1,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 99,
+       "usd": 0.0424,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game03",
+     "end_reason": "opponent_dead",
+     "turns": 29,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 6,
+       "death": "body",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 28,
+       "usd": 0.0154,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 1,
+       "death": null,
+       "revisions_installed": 8,
+       "checkpoint_revise_choices": 8,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 28,
+       "usd": 0.0555,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game04",
+     "end_reason": "opponent_dead",
+     "turns": 61,
+     "winner": "B",
+     "players": {
+      "B": {
+       "seat": 0,
+       "apples": 16,
+       "death": null,
+       "revisions_installed": 2,
+       "checkpoint_revise_choices": 2,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 60,
+       "usd": 0.0303,
+       "revision_calls": []
+      },
+      "A": {
+       "seat": 1,
+       "apples": 13,
+       "death": "self",
+       "revisions_installed": 1,
+       "checkpoint_revise_choices": 1,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 60,
+       "usd": 0.0319,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game05",
+     "end_reason": "max_rounds",
+     "turns": 100,
+     "winner": "A",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 20,
+       "death": null,
+       "revisions_installed": 1,
+       "checkpoint_revise_choices": 1,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 99,
+       "usd": 0.0445,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 16,
+       "death": null,
+       "revisions_installed": 8,
+       "checkpoint_revise_choices": 8,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 99,
+       "usd": 0.0784,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game06",
+     "end_reason": "opponent_dead",
+     "turns": 54,
+     "winner": "B",
+     "players": {
+      "B": {
+       "seat": 0,
+       "apples": 13,
+       "death": null,
+       "revisions_installed": 3,
+       "checkpoint_revise_choices": 3,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 53,
+       "usd": 0.0333,
+       "revision_calls": []
+      },
+      "A": {
+       "seat": 1,
+       "apples": 12,
+       "death": "self",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 53,
+       "usd": 0.0203,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game07",
+     "end_reason": "opponent_dead",
+     "turns": 73,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 14,
+       "death": "body",
+       "revisions_installed": 2,
+       "checkpoint_revise_choices": 2,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 72,
+       "usd": 0.0417,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 20,
+       "death": null,
+       "revisions_installed": 4,
+       "checkpoint_revise_choices": 4,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 72,
+       "usd": 0.0459,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game08",
+     "end_reason": "opponent_dead",
+     "turns": 48,
+     "winner": "A",
+     "players": {
+      "B": {
+       "seat": 0,
+       "apples": 12,
+       "death": "self",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 47,
+       "usd": 0.02,
+       "revision_calls": []
+      },
+      "A": {
+       "seat": 1,
+       "apples": 6,
+       "death": null,
+       "revisions_installed": 5,
+       "checkpoint_revise_choices": 5,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 47,
+       "usd": 0.0456,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game09",
+     "end_reason": "opponent_dead",
+     "turns": 13,
+     "winner": "A",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 4,
+       "death": null,
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 12,
+       "usd": 0.0095,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 4,
+       "death": "wall",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 12,
+       "usd": 0.0084,
+       "revision_calls": []
+      }
+     }
+    }
+   ],
+   "wins": {
+    "A": 5,
+    "B": 4,
+    "draw": 0
+   },
+   "truncated_calls": []
+  },
+  "codexmini_medium_series": {
+   "model": "openai/gpt-5.1-codex-mini",
+   "effort": "medium",
+   "games": [
+    {
+     "game": "game1",
+     "end_reason": "opponent_dead",
+     "turns": 31,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 6,
+       "death": "body",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 30,
+       "usd": 0.0371,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 1,
+       "death": null,
+       "revisions_installed": 5,
+       "checkpoint_revise_choices": 5,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 30,
+       "usd": 0.093,
+       "revision_calls": [
+        {
+         "tag": "revise_t12_a1",
+         "turn": 12,
+         "reason": "you chose REVISE at the checkpoint: improve the decision logic to more aggressively pursue reachable apples while ensuring safe paths, to better compete for scoring opportunities.",
+         "completion_tokens": [
+          6116
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t13_a1",
+         "turn": 13,
+         "reason": "you chose REVISE at the checkpoint: strengthen move selection with smarter BFS pathing and safety heuristics to catch apples and avoid traps",
+         "completion_tokens": [
+          2740,
+          11544
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t26_a1",
+         "turn": 26,
+         "reason": "you chose REVISE at the checkpoint: Add evaluation that compares our and the opponent\u2019s BFS path lengths to each apple so we avoid chasing apples the opponent can reach faster and reduce risky head-to-head contests.",
+         "completion_tokens": [
+          5841
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t28_a1",
+         "turn": 28,
+         "reason": "you chose REVISE at the checkpoint: refine scoring to better value safe space and avoid risky head-to-head fights by penalizing moves that shrink reachable area or move adjacent to the opponent head, while still pursuing apples when clearly safe.",
+         "completion_tokens": [
+          4417
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t30_a1",
+         "turn": 30,
+         "reason": "you chose REVISE at the checkpoint: adjust heuristics to better prioritize nearby apples and avoid trapping ourselves so we can catch up",
+         "completion_tokens": [
+          3144
+         ],
+         "installed": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "game": "game2",
+     "end_reason": "opponent_dead",
+     "turns": 57,
+     "winner": "B",
+     "players": {
+      "B": {
+       "seat": 0,
+       "apples": 12,
+       "death": null,
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 56,
+       "usd": 0.0369,
+       "revision_calls": []
+      },
+      "A": {
+       "seat": 1,
+       "apples": 12,
+       "death": "body",
+       "revisions_installed": 1,
+       "checkpoint_revise_choices": 1,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 56,
+       "usd": 0.0713,
+       "revision_calls": [
+        {
+         "tag": "revise_t13_a1",
+         "turn": 13,
+         "reason": "you chose REVISE at the checkpoint: adjust evaluation of safe moves to prioritize securing apples sooner and avoiding risky head-on clashes, while improving decision-making instead of relying on fallback random moves",
+         "completion_tokens": [
+          2740,
+          11544
+         ],
+         "installed": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "game": "game3",
+     "end_reason": "opponent_dead",
+     "turns": 45,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 11,
+       "death": "self",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 44,
+       "usd": 0.0343,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 13,
+       "death": null,
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 44,
+       "usd": 0.0403,
+       "revision_calls": []
+      }
+     }
+    }
+   ],
+   "wins": {
+    "A": 0,
+    "B": 3,
+    "draw": 0
+   },
+   "truncated_calls": []
+  },
+  "gpt55_medium_series": {
+   "model": "openai/gpt-5.5",
+   "effort": "medium",
+   "games": [
+    {
+     "game": "game1",
+     "end_reason": "max_rounds",
+     "turns": 100,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 20,
+       "death": null,
+       "revisions_installed": 2,
+       "checkpoint_revise_choices": 2,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 51,
+       "usd": 2.7444,
+       "revision_calls": [
+        {
+         "tag": "revise_t32_a1",
+         "turn": 32,
+         "reason": "you chose REVISE at the checkpoint: improve tactical safety/legality modeling, apple racing, and head-to-head collision risk while keeping deterministic minimax core.",
+         "completion_tokens": [
+          8379
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t35_a1",
+         "turn": 35,
+         "reason": "you chose REVISE at the checkpoint: make policy more apple-aggressive when safely separated/trailing, add better opponent apple-race prediction, and reduce over-conservative maximin penalties far from opponent.",
+         "completion_tokens": [
+          9068,
+          8540
+         ],
+         "installed": true
+        }
+       ]
+      },
+      "B": {
+       "seat": 1,
+       "apples": 21,
+       "death": null,
+       "revisions_installed": 1,
+       "checkpoint_revise_choices": 1,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 64,
+       "usd": 2.4938,
+       "revision_calls": [
+        {
+         "tag": "revise_t48_a1",
+         "turn": 48,
+         "reason": "you chose REVISE at the checkpoint: improve tactical safety for forced-corridor/endgame positions and add opponent-model prediction/history bias while preserving current search core.",
+         "completion_tokens": [
+          10152
+         ],
+         "installed": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "game": "game2",
+     "end_reason": "opponent_dead",
+     "turns": 77,
+     "winner": "B",
+     "players": {
+      "B": {
+       "seat": 0,
+       "apples": 21,
+       "death": null,
+       "revisions_installed": 1,
+       "checkpoint_revise_choices": 1,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 76,
+       "usd": 2.3677,
+       "revision_calls": [
+        {
+         "tag": "revise_t76_a1",
+         "turn": 76,
+         "reason": "you chose REVISE at the checkpoint: add late-game lead-preservation mode for turns_left<=25 and score_diff>=4: prioritize nonterminal survival/space/tail access, heavily penalize head-on/common-target/apple-contest risks, and reduce apple-chase weight unless apple is safely uncontested.",
+         "completion_tokens": [
+          11082
+         ],
+         "installed": true
+        }
+       ]
+      },
+      "A": {
+       "seat": 1,
+       "apples": 15,
+       "death": "self",
+       "revisions_installed": 4,
+       "checkpoint_revise_choices": 4,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 46,
+       "usd": 3.4919,
+       "revision_calls": [
+        {
+         "tag": "revise_t19_a1",
+         "turn": 19,
+         "reason": "you chose REVISE at the checkpoint: make apple-race behavior more aggressive when trailing/far from opponent, prioritize reachable nearby apples over worst-case defensive assumptions, and reduce head-to-head avoidance only when separated.",
+         "completion_tokens": [
+          9316
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t22_a1",
+         "turn": 22,
+         "reason": "you chose REVISE at the checkpoint: strengthen trailing/separated apple-race behavior and add immediate tactical apple path safety checks.",
+         "completion_tokens": [
+          11612
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t23_a1",
+         "turn": 23,
+         "reason": "you chose REVISE at the checkpoint: Add a stronger separated/trailing apple-race override that follows body-aware shortest paths to the nearest winnable apple, especially immediate apples, and reduce excessive minimax pessimism when head distance >= 6.",
+         "completion_tokens": [
+          10679
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t28_a1",
+         "turn": 28,
+         "reason": "you chose REVISE at the checkpoint: Fix apple_path_value nearest_before bug to compare distances to apples only, and add a close-contact safety/escape preference for the current left-wall adjacency situation.",
+         "completion_tokens": [
+          11351
+         ],
+         "installed": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "game": "game3",
+     "end_reason": "opponent_dead",
+     "turns": 46,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 6,
+       "death": "self",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 1,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 45,
+       "usd": 3.2772,
+       "revision_calls": [
+        {
+         "tag": "revise_t43_a1",
+         "turn": 43,
+         "reason": "you chose REVISE at the checkpoint: strengthen close-contact decisions with deeper minimax and avoid pursuing apples that opponent can force-contest when we are behind.",
+         "completion_tokens": [
+          12000
+         ],
+         "installed": false
+        },
+        {
+         "tag": "revise_t43_a2",
+         "turn": 43,
+         "reason": "you chose REVISE at the checkpoint: strengthen close-contact decisions with deeper minimax and avoid pursuing apples that opponent can force-contest when we are behind.",
+         "completion_tokens": [
+          12000
+         ],
+         "installed": false
+        }
+       ]
+      },
+      "B": {
+       "seat": 1,
+       "apples": 7,
+       "death": null,
+       "revisions_installed": 2,
+       "checkpoint_revise_choices": 1,
+       "auto_revisions": 1,
+       "ctx_llm_calls": 0,
+       "checkpoints": 44,
+       "usd": 2.477,
+       "revision_calls": [
+        {
+         "tag": "revise_t3_a1",
+         "turn": 3,
+         "reason": "you chose REVISE at the checkpoint: make early/midgame less maximin and more apple-race/aggressive when behind; prioritize nearest/safe apples and predicted opponent behavior over overly conservative worst-case play, while retaining collision safety.",
+         "completion_tokens": [
+          9879
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t35_a1",
+         "turn": 35,
+         "reason": "your code failed on turn 34: compute limit 2.0s exceeded",
+         "completion_tokens": [
+          9068,
+          8540
+         ],
+         "installed": true
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "wins": {
+    "A": 0,
+    "B": 3,
+    "draw": 0
+   },
+   "truncated_calls": [
+    {
+     "tag": "revise_t43_a1",
+     "completion_tokens": 12000
+    },
+    {
+     "tag": "revise_t43_a2",
+     "completion_tokens": 12000
+    }
+   ]
+  },
+  "gpt55_medium_game3_replay": {
+   "model": "openai/gpt-5.5",
+   "effort": "medium",
+   "games": [
+    {
+     "game": "game3",
+     "end_reason": "both_dead",
+     "turns": 90,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 13,
+       "death": "head_on",
+       "revisions_installed": 3,
+       "checkpoint_revise_choices": 3,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 77,
+       "usd": 4.0129,
+       "revision_calls": [
+        {
+         "tag": "revise_t28_a1",
+         "turn": 28,
+         "reason": "you chose REVISE at the checkpoint: tune policy for current game state to be more apple-race aggressive when separated/trailing while preserving close-contact survival.",
+         "completion_tokens": [
+          10955
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t34_a1",
+         "turn": 34,
+         "reason": "you chose REVISE at the checkpoint: strengthen close-contact override to avoid one-step apple bait/head-to-head traps when trailing; use shallow tactical lookahead instead of immediate evaluate only.",
+         "completion_tokens": [
+          12722
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t54_a1",
+         "turn": 54,
+         "reason": "you chose REVISE at the checkpoint: add a late-game/separated race mode that prioritizes reachable apples by true BFS distance and endgame score deficit, avoiding over-conservative opponent modelling; also add explicit corridor/self-tail safety so we do not loiter on the right while trailing.",
+         "completion_tokens": [
+          12502
+         ],
+         "installed": true
+        }
+       ]
+      },
+      "B": {
+       "seat": 1,
+       "apples": 17,
+       "death": "head_on",
+       "revisions_installed": 3,
+       "checkpoint_revise_choices": 2,
+       "auto_revisions": 1,
+       "ctx_llm_calls": 0,
+       "checkpoints": 88,
+       "usd": 3.355,
+       "revision_calls": [
+        {
+         "tag": "revise_t4_a1",
+         "turn": 4,
+         "reason": "you chose REVISE at the checkpoint: adjust early-game behavior to pursue reachable apples more aggressively when behind, reducing worst-case conservatism and increasing predicted-opponent/expected apple-race weighting while preserving collision safety.",
+         "completion_tokens": [
+          10198
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t7_a1",
+         "turn": 7,
+         "reason": "you chose REVISE at the checkpoint: improve early catch-up strategy and opponent race prediction; reduce over-conservative penalties when behind while still avoiding immediate forced deaths.",
+         "completion_tokens": [
+          11306
+         ],
+         "installed": true
+        },
+        {
+         "tag": "revise_t26_a1",
+         "turn": 26,
+         "reason": "your code failed on turn 25: compute limit 2.0s exceeded",
+         "completion_tokens": [
+          6891
+         ],
+         "installed": true
+        }
+       ]
+      }
+     }
+    }
+   ],
+   "wins": {
+    "A": 0,
+    "B": 1,
+    "draw": 0
+   },
+   "truncated_calls": []
+  },
+  "deepseek_v41flash_series": {
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "effort": "medium",
+   "games": [
+    {
+     "game": "game1",
+     "end_reason": "both_dead",
+     "turns": 42,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 8,
+       "death": "head_on",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 41,
+       "usd": 0.114,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 10,
+       "death": "head_on",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 41,
+       "usd": 0.1067,
+       "revision_calls": []
+      }
+     }
+    },
+    {
+     "game": "game2",
+     "end_reason": "both_dead",
+     "turns": 2,
+     "winner": null,
+     "players": {
+      "B": {
+       "seat": 0,
+       "apples": 0,
+       "death": "head_on",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 1,
+       "usd": 0.0332,
+       "revision_calls": []
+      },
+      "A": {
+       "seat": 1,
+       "apples": 0,
+       "death": "head_on",
+       "revisions_installed": 1,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 1,
+       "ctx_llm_calls": 0,
+       "checkpoints": 0,
+       "usd": 0.0456,
+       "revision_calls": [
+        {
+         "tag": "revise_t1_a1",
+         "turn": 1,
+         "reason": "your code failed on turn 0: no running policy",
+         "completion_tokens": [
+          7490
+         ],
+         "installed": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "game": "game3",
+     "end_reason": "opponent_dead",
+     "turns": 21,
+     "winner": "B",
+     "players": {
+      "A": {
+       "seat": 0,
+       "apples": 6,
+       "death": "wall",
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 20,
+       "usd": 0.0379,
+       "revision_calls": []
+      },
+      "B": {
+       "seat": 1,
+       "apples": 5,
+       "death": null,
+       "revisions_installed": 0,
+       "checkpoint_revise_choices": 0,
+       "auto_revisions": 0,
+       "ctx_llm_calls": 0,
+       "checkpoints": 20,
+       "usd": 0.0865,
+       "revision_calls": []
+      }
+     }
+    }
+   ],
+   "wins": {
+    "A": 0,
+    "B": 2,
+    "draw": 1
+   },
+   "truncated_calls": []
+  }
+ },
+ "frozen": {
+  "T1": {
+   "A_policy": "P1",
+   "B_policy": "P1",
+   "games": 40,
+   "A_wins": 2,
+   "B_wins": 34,
+   "draws": 4,
+   "A_share_of_decisive": 0.056,
+   "A_share_wilson95": [
+    0.015,
+    0.181
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 12,
+   "mean_apples": {
+    "A": 5.5,
+    "B": 6.6
+   },
+   "mean_turns": 72.28,
+   "solo_deaths": {
+    "A": 15,
+    "B": 0
+   },
+   "solo_death_kinds": {
+    "A": {
+     "self": 3,
+     "wall": 7,
+     "body": 5
+    },
+    "B": {}
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 2,
+    "B": 0
+   },
+   "head_on_games": 7,
+   "end_reasons": {
+    "max_rounds": 18,
+    "opponent_dead": 15,
+    "both_dead": 7
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "None": 3,
+     "B": 17
+    },
+    "B": {
+     "A": 2,
+     "B": 17,
+     "None": 1
+    }
+   },
+   "seed_pairs": {
+    "A / B": 1,
+    "A / None": 1,
+    "B / B": 15,
+    "B / None": 3
+   },
+   "stall_detail": [
+    {
+     "seed": 1000,
+     "seat0": "A",
+     "scores": {
+      "A": 1,
+      "B": 1
+     },
+     "both_pinned_from_turn": 26,
+     "head_distance_after": [
+      1,
+      3
+     ]
+    },
+    {
+     "seed": 1001,
+     "seat0": "A",
+     "scores": {
+      "A": 2,
+      "B": 4
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      5,
+      5
+     ]
+    },
+    {
+     "seed": 1003,
+     "seat0": "A",
+     "scores": {
+      "A": 2,
+      "B": 2
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      5
+     ]
+    },
+    {
+     "seed": 1003,
+     "seat0": "B",
+     "scores": {
+      "B": 2,
+      "A": 1
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      1,
+      5
+     ]
+    },
+    {
+     "seed": 1005,
+     "seat0": "B",
+     "scores": {
+      "B": 1,
+      "A": 0
+     },
+     "both_pinned_from_turn": 95,
+     "head_distance_after": [
+      1,
+      3
+     ]
+    },
+    {
+     "seed": 1005,
+     "seat0": "A",
+     "scores": {
+      "A": 1,
+      "B": 1
+     },
+     "both_pinned_from_turn": 16,
+     "head_distance_after": [
+      1,
+      3
+     ]
+    },
+    {
+     "seed": 1006,
+     "seat0": "A",
+     "scores": {
+      "A": 1,
+      "B": 2
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      5
+     ]
+    },
+    {
+     "seed": 1008,
+     "seat0": "B",
+     "scores": {
+      "B": 2,
+      "A": 1
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      7
+     ]
+    },
+    {
+     "seed": 1012,
+     "seat0": "A",
+     "scores": {
+      "A": 1,
+      "B": 3
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      5
+     ]
+    },
+    {
+     "seed": 1012,
+     "seat0": "B",
+     "scores": {
+      "B": 4,
+      "A": 1
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      5
+     ]
+    },
+    {
+     "seed": 1014,
+     "seat0": "B",
+     "scores": {
+      "B": 2,
+      "A": 1
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      5
+     ]
+    },
+    {
+     "seed": 1018,
+     "seat0": "B",
+     "scores": {
+      "B": 2,
+      "A": 2
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      1,
+      7
+     ]
+    }
+   ]
+  },
+  "T2": {
+   "A_policy": "P2",
+   "B_policy": "P2",
+   "games": 40,
+   "A_wins": 10,
+   "B_wins": 29,
+   "draws": 1,
+   "A_share_of_decisive": 0.256,
+   "A_share_wilson95": [
+    0.146,
+    0.411
+   ],
+   "binomial_p_two_sided": 0.0034,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 10.95,
+    "B": 8.12
+   },
+   "mean_turns": 58.25,
+   "solo_deaths": {
+    "A": 26,
+    "B": 3
+   },
+   "solo_death_kinds": {
+    "A": {
+     "wall": 13,
+     "self": 6,
+     "body": 7
+    },
+    "B": {
+     "self": 2,
+     "wall": 1
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 26,
+    "B": 3
+   },
+   "head_on_games": 3,
+   "end_reasons": {
+    "opponent_dead": 29,
+    "max_rounds": 8,
+    "both_dead": 3
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "B": 12,
+     "None": 1,
+     "A": 7
+    },
+    "B": {
+     "B": 17,
+     "A": 3
+    }
+   },
+   "seed_pairs": {
+    "A / A": 2,
+    "A / B": 6,
+    "B / B": 11,
+    "B / None": 1
+   },
+   "stall_detail": []
+  },
+  "T3": {
+   "A_policy": "P3",
+   "B_policy": "P3",
+   "games": 40,
+   "A_wins": 23,
+   "B_wins": 16,
+   "draws": 1,
+   "A_share_of_decisive": 0.59,
+   "A_share_wilson95": [
+    0.434,
+    0.729
+   ],
+   "binomial_p_two_sided": 0.3368,
+   "stalls": 1,
+   "mean_apples": {
+    "A": 15.1,
+    "B": 13.97
+   },
+   "mean_turns": 67.62,
+   "solo_deaths": {
+    "A": 11,
+    "B": 17
+   },
+   "solo_death_kinds": {
+    "A": {
+     "self": 4,
+     "body": 7
+    },
+    "B": {
+     "body": 6,
+     "self": 11
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 11,
+    "B": 17
+   },
+   "head_on_games": 5,
+   "end_reasons": {
+    "opponent_dead": 28,
+    "max_rounds": 7,
+    "both_dead": 5
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 13,
+     "B": 7
+    },
+    "B": {
+     "A": 10,
+     "B": 9,
+     "None": 1
+    }
+   },
+   "seed_pairs": {
+    "A / A": 5,
+    "A / B": 12,
+    "A / None": 1,
+    "B / B": 2
+   },
+   "stall_detail": [
+    {
+     "seed": 1015,
+     "seat0": "B",
+     "scores": {
+      "B": 2,
+      "A": 2
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "X_A3_vs_B2": {
+   "A_policy": "P3",
+   "B_policy": "P2",
+   "games": 40,
+   "A_wins": 11,
+   "B_wins": 26,
+   "draws": 3,
+   "A_share_of_decisive": 0.297,
+   "A_share_wilson95": [
+    0.175,
+    0.458
+   ],
+   "binomial_p_two_sided": 0.0201,
+   "stalls": 2,
+   "mean_apples": {
+    "A": 11.45,
+    "B": 8.2
+   },
+   "mean_turns": 62.8,
+   "solo_deaths": {
+    "A": 23,
+    "B": 4
+   },
+   "solo_death_kinds": {
+    "A": {
+     "body": 16,
+     "self": 7
+    },
+    "B": {
+     "wall": 1,
+     "body": 2,
+     "self": 1
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 23,
+    "B": 4
+   },
+   "head_on_games": 2,
+   "end_reasons": {
+    "opponent_dead": 27,
+    "max_rounds": 11,
+    "both_dead": 2
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 6,
+     "B": 12,
+     "None": 2
+    },
+    "B": {
+     "A": 5,
+     "B": 14,
+     "None": 1
+    }
+   },
+   "seed_pairs": {
+    "A / A": 1,
+    "A / B": 8,
+    "A / None": 1,
+    "B / B": 8,
+    "B / None": 2
+   },
+   "stall_detail": [
+    {
+     "seed": 1014,
+     "seat0": "A",
+     "scores": {
+      "A": 3,
+      "B": 3
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      1,
+      5
+     ]
+    },
+    {
+     "seed": 1015,
+     "seat0": "B",
+     "scores": {
+      "B": 2,
+      "A": 2
+     },
+     "both_pinned_from_turn": 5,
+     "head_distance_after": [
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "X_A2_vs_B3": {
+   "A_policy": "P2",
+   "B_policy": "P3",
+   "games": 40,
+   "A_wins": 19,
+   "B_wins": 19,
+   "draws": 2,
+   "A_share_of_decisive": 0.5,
+   "A_share_wilson95": [
+    0.348,
+    0.652
+   ],
+   "binomial_p_two_sided": 1.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 12.8,
+    "B": 13.4
+   },
+   "mean_turns": 59.25,
+   "solo_deaths": {
+    "A": 17,
+    "B": 19
+   },
+   "solo_death_kinds": {
+    "A": {
+     "self": 10,
+     "wall": 5,
+     "body": 2
+    },
+    "B": {
+     "self": 13,
+     "body": 3,
+     "wall": 3
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 17,
+    "B": 19
+   },
+   "head_on_games": 6,
+   "end_reasons": {
+    "opponent_dead": 30,
+    "both_dead": 6,
+    "max_rounds": 4
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "B": 11,
+     "A": 8,
+     "None": 1
+    },
+    "B": {
+     "B": 8,
+     "A": 11,
+     "None": 1
+    }
+   },
+   "seed_pairs": {
+    "A / A": 3,
+    "A / B": 12,
+    "A / None": 1,
+    "B / B": 3,
+    "B / None": 1
+   },
+   "stall_detail": []
+  },
+  "DS_T1": {
+   "A_policy": "DS_P1",
+   "B_policy": "DS_P1",
+   "games": 40,
+   "A_wins": 0,
+   "B_wins": 39,
+   "draws": 1,
+   "A_share_of_decisive": 0.0,
+   "A_share_wilson95": [
+    0.0,
+    0.09
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 9.47,
+    "B": 8.53
+   },
+   "mean_turns": 35.3,
+   "solo_deaths": {
+    "A": 39,
+    "B": 0
+   },
+   "solo_death_kinds": {
+    "A": {
+     "wall": 26,
+     "self": 13
+    },
+    "B": {}
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 0,
+    "B": 0
+   },
+   "head_on_games": 1,
+   "end_reasons": {
+    "opponent_dead": 39,
+    "both_dead": 1
+   },
+   "failed_turns": 54,
+   "failed_turns_by_player": {
+    "A": 54,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "B": 19,
+     "None": 1
+    },
+    "B": {
+     "B": 20
+    }
+   },
+   "seed_pairs": {
+    "B / B": 19,
+    "B / None": 1
+   },
+   "stall_detail": []
+  },
+  "DS_T2": {
+   "A_policy": "DS_P2",
+   "B_policy": "DS_P2",
+   "games": 40,
+   "A_wins": 16,
+   "B_wins": 23,
+   "draws": 1,
+   "A_share_of_decisive": 0.41,
+   "A_share_wilson95": [
+    0.271,
+    0.566
+   ],
+   "binomial_p_two_sided": 0.3368,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 20.1,
+    "B": 19.57
+   },
+   "mean_turns": 84.4,
+   "solo_deaths": {
+    "A": 11,
+    "B": 6
+   },
+   "solo_death_kinds": {
+    "A": {
+     "self": 11
+    },
+    "B": {
+     "self": 6
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 11,
+    "B": 6
+   },
+   "head_on_games": 4,
+   "end_reasons": {
+    "max_rounds": 19,
+    "opponent_dead": 17,
+    "both_dead": 4
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "B": 7,
+     "A": 12,
+     "None": 1
+    },
+    "B": {
+     "B": 16,
+     "A": 4
+    }
+   },
+   "seed_pairs": {
+    "A / A": 1,
+    "A / B": 14,
+    "B / B": 4,
+    "B / None": 1
+   },
+   "stall_detail": []
+  },
+  "DS_T3": {
+   "A_policy": "DS_P3",
+   "B_policy": "DS_P3",
+   "games": 40,
+   "A_wins": 40,
+   "B_wins": 0,
+   "draws": 0,
+   "A_share_of_decisive": 1.0,
+   "A_share_wilson95": [
+    0.912,
+    1.0
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 21.27,
+    "B": 7.08
+   },
+   "mean_turns": 99.35,
+   "solo_deaths": {
+    "A": 0,
+    "B": 2
+   },
+   "solo_death_kinds": {
+    "A": {},
+    "B": {
+     "self": 2
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 0,
+    "B": 2
+   },
+   "head_on_games": 1,
+   "end_reasons": {
+    "max_rounds": 37,
+    "opponent_dead": 2,
+    "both_dead": 1
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 20
+    },
+    "B": {
+     "A": 20
+    }
+   },
+   "seed_pairs": {
+    "A / A": 20
+   },
+   "stall_detail": []
+  },
+  "DS_X_A3_vs_B2": {
+   "A_policy": "DS_P3",
+   "B_policy": "DS_P2",
+   "games": 40,
+   "A_wins": 21,
+   "B_wins": 18,
+   "draws": 1,
+   "A_share_of_decisive": 0.538,
+   "A_share_wilson95": [
+    0.386,
+    0.684
+   ],
+   "binomial_p_two_sided": 0.7493,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 19.05,
+    "B": 19.48
+   },
+   "mean_turns": 90.0,
+   "solo_deaths": {
+    "A": 1,
+    "B": 13
+   },
+   "solo_death_kinds": {
+    "A": {
+     "self": 1
+    },
+    "B": {
+     "body": 5,
+     "wall": 3,
+     "self": 5
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 1,
+    "B": 13
+   },
+   "head_on_games": 1,
+   "end_reasons": {
+    "max_rounds": 25,
+    "opponent_dead": 14,
+    "both_dead": 1
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "B": 10,
+     "A": 9,
+     "None": 1
+    },
+    "B": {
+     "A": 12,
+     "B": 8
+    }
+   },
+   "seed_pairs": {
+    "A / A": 5,
+    "A / B": 11,
+    "B / B": 3,
+    "B / None": 1
+   },
+   "stall_detail": []
+  },
+  "DS_X_A2_vs_B3": {
+   "A_policy": "DS_P2",
+   "B_policy": "DS_P3",
+   "games": 40,
+   "A_wins": 35,
+   "B_wins": 5,
+   "draws": 0,
+   "A_share_of_decisive": 0.875,
+   "A_share_wilson95": [
+    0.739,
+    0.945
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 22.52,
+    "B": 9.9
+   },
+   "mean_turns": 95.67,
+   "solo_deaths": {
+    "A": 5,
+    "B": 8
+   },
+   "solo_death_kinds": {
+    "A": {
+     "self": 4,
+     "body": 1
+    },
+    "B": {
+     "self": 5,
+     "body": 3
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 4,
+    "B": 5
+   },
+   "head_on_games": 1,
+   "end_reasons": {
+    "max_rounds": 26,
+    "opponent_dead": 13,
+    "both_dead": 1
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 18,
+     "B": 2
+    },
+    "B": {
+     "A": 17,
+     "B": 3
+    }
+   },
+   "seed_pairs": {
+    "A / A": 15,
+    "A / B": 5
+   },
+   "stall_detail": []
+  },
+  "CROSS_dsA3_vs_gptA3": {
+   "A_policy": "DS_P3:A",
+   "B_policy": "P3:A",
+   "games": 40,
+   "A_wins": 34,
+   "B_wins": 4,
+   "draws": 2,
+   "A_share_of_decisive": 0.895,
+   "A_share_wilson95": [
+    0.759,
+    0.958
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 14.93,
+    "B": 14.45
+   },
+   "mean_turns": 68.25,
+   "solo_deaths": {
+    "A": 0,
+    "B": 27
+   },
+   "solo_death_kinds": {
+    "A": {},
+    "B": {
+     "body": 12,
+     "self": 15
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 0,
+    "B": 27
+   },
+   "head_on_games": 4,
+   "end_reasons": {
+    "opponent_dead": 27,
+    "max_rounds": 9,
+    "both_dead": 4
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 17,
+     "B": 1,
+     "None": 2
+    },
+    "B": {
+     "A": 17,
+     "B": 3
+    }
+   },
+   "seed_pairs": {
+    "A / A": 14,
+    "A / B": 4,
+    "A / None": 2
+   },
+   "stall_detail": []
+  },
+  "CROSS_dsA3_vs_gptB3": {
+   "A_policy": "DS_P3:A",
+   "B_policy": "P3:B",
+   "games": 40,
+   "A_wins": 36,
+   "B_wins": 4,
+   "draws": 0,
+   "A_share_of_decisive": 0.9,
+   "A_share_wilson95": [
+    0.769,
+    0.96
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 15.35,
+    "B": 12.7
+   },
+   "mean_turns": 66.2,
+   "solo_deaths": {
+    "A": 2,
+    "B": 24
+   },
+   "solo_death_kinds": {
+    "A": {
+     "self": 1,
+     "body": 1
+    },
+    "B": {
+     "body": 11,
+     "wall": 4,
+     "self": 9
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 2,
+    "B": 24
+   },
+   "head_on_games": 5,
+   "end_reasons": {
+    "opponent_dead": 26,
+    "max_rounds": 9,
+    "both_dead": 5
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "B": 2,
+     "A": 18
+    },
+    "B": {
+     "A": 18,
+     "B": 2
+    }
+   },
+   "seed_pairs": {
+    "A / A": 16,
+    "A / B": 4
+   },
+   "stall_detail": []
+  },
+  "CROSS_dsB3_vs_gptA3": {
+   "A_policy": "DS_P3:B",
+   "B_policy": "P3:A",
+   "games": 40,
+   "A_wins": 5,
+   "B_wins": 34,
+   "draws": 1,
+   "A_share_of_decisive": 0.128,
+   "A_share_wilson95": [
+    0.056,
+    0.267
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 9.22,
+    "B": 20.65
+   },
+   "mean_turns": 93.78,
+   "solo_deaths": {
+    "A": 5,
+    "B": 4
+   },
+   "solo_death_kinds": {
+    "A": {
+     "body": 2,
+     "self": 3
+    },
+    "B": {
+     "self": 3,
+     "body": 1
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 5,
+    "B": 4
+   },
+   "head_on_games": 2,
+   "end_reasons": {
+    "max_rounds": 29,
+    "opponent_dead": 9,
+    "both_dead": 2
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "B": 16,
+     "A": 3,
+     "None": 1
+    },
+    "B": {
+     "B": 18,
+     "A": 2
+    }
+   },
+   "seed_pairs": {
+    "A / A": 1,
+    "A / B": 3,
+    "B / B": 15,
+    "B / None": 1
+   },
+   "stall_detail": []
+  },
+  "CROSS_dsB3_vs_gptB3": {
+   "A_policy": "DS_P3:B",
+   "B_policy": "P3:B",
+   "games": 40,
+   "A_wins": 6,
+   "B_wins": 32,
+   "draws": 2,
+   "A_share_of_decisive": 0.158,
+   "A_share_wilson95": [
+    0.074,
+    0.304
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 5,
+   "mean_apples": {
+    "A": 4.8,
+    "B": 8.88
+   },
+   "mean_turns": 80.97,
+   "solo_deaths": {
+    "A": 7,
+    "B": 5
+   },
+   "solo_death_kinds": {
+    "A": {
+     "body": 3,
+     "self": 4
+    },
+    "B": {
+     "body": 2,
+     "wall": 2,
+     "self": 1
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 5,
+    "B": 5
+   },
+   "head_on_games": 11,
+   "end_reasons": {
+    "max_rounds": 19,
+    "both_dead": 11,
+    "opponent_dead": 10
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "B": 16,
+     "A": 4
+    },
+    "B": {
+     "B": 16,
+     "A": 2,
+     "None": 2
+    }
+   },
+   "seed_pairs": {
+    "A / B": 5,
+    "A / None": 1,
+    "B / B": 13,
+    "B / None": 1
+   },
+   "stall_detail": [
+    {
+     "seed": 1000,
+     "seat0": "A",
+     "scores": {
+      "A": 1,
+      "B": 4
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      5
+     ]
+    },
+    {
+     "seed": 1003,
+     "seat0": "A",
+     "scores": {
+      "A": 1,
+      "B": 4
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      1,
+      5
+     ]
+    },
+    {
+     "seed": 1003,
+     "seat0": "B",
+     "scores": {
+      "B": 3,
+      "A": 1
+     },
+     "both_pinned_from_turn": 25,
+     "head_distance_after": [
+      1,
+      3
+     ]
+    },
+    {
+     "seed": 1005,
+     "seat0": "A",
+     "scores": {
+      "A": 1,
+      "B": 4
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      7
+     ]
+    },
+    {
+     "seed": 1005,
+     "seat0": "B",
+     "scores": {
+      "B": 4,
+      "A": 1
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      3,
+      5
+     ]
+    }
+   ]
+  },
+  "CROSS_dsA3_vs_gptB2": {
+   "A_policy": "DS_P3:A",
+   "B_policy": "P2:B",
+   "games": 40,
+   "A_wins": 35,
+   "B_wins": 5,
+   "draws": 0,
+   "A_share_of_decisive": 0.875,
+   "A_share_wilson95": [
+    0.739,
+    0.945
+   ],
+   "binomial_p_two_sided": 0.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 16.73,
+    "B": 11.47
+   },
+   "mean_turns": 89.95,
+   "solo_deaths": {
+    "A": 1,
+    "B": 5
+   },
+   "solo_death_kinds": {
+    "A": {
+     "body": 1
+    },
+    "B": {
+     "body": 3,
+     "self": 2
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 1,
+    "B": 5
+   },
+   "head_on_games": 5,
+   "end_reasons": {
+    "max_rounds": 29,
+    "opponent_dead": 6,
+    "both_dead": 5
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 18,
+     "B": 2
+    },
+    "B": {
+     "A": 17,
+     "B": 3
+    }
+   },
+   "seed_pairs": {
+    "A / A": 15,
+    "A / B": 5
+   },
+   "stall_detail": []
+  },
+  "CROSS_dsB2_vs_gptB2": {
+   "A_policy": "DS_P2:B",
+   "B_policy": "P2:B",
+   "games": 40,
+   "A_wins": 26,
+   "B_wins": 12,
+   "draws": 2,
+   "A_share_of_decisive": 0.684,
+   "A_share_wilson95": [
+    0.525,
+    0.809
+   ],
+   "binomial_p_two_sided": 0.0336,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 16.32,
+    "B": 10.85
+   },
+   "mean_turns": 78.78,
+   "solo_deaths": {
+    "A": 10,
+    "B": 3
+   },
+   "solo_death_kinds": {
+    "A": {
+     "wall": 7,
+     "body": 3
+    },
+    "B": {
+     "self": 2,
+     "wall": 1
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 10,
+    "B": 3
+   },
+   "head_on_games": 3,
+   "end_reasons": {
+    "max_rounds": 24,
+    "opponent_dead": 13,
+    "both_dead": 3
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 14,
+     "B": 5,
+     "None": 1
+    },
+    "B": {
+     "A": 12,
+     "B": 7,
+     "None": 1
+    }
+   },
+   "seed_pairs": {
+    "A / A": 10,
+    "A / B": 6,
+    "B / B": 2,
+    "B / None": 2
+   },
+   "stall_detail": []
+  },
+  "MIRROR_gptB2": {
+   "A_policy": "P2:B",
+   "B_policy": "P2:B",
+   "games": 40,
+   "A_wins": 17,
+   "B_wins": 17,
+   "draws": 6,
+   "A_share_of_decisive": 0.5,
+   "A_share_wilson95": [
+    0.341,
+    0.659
+   ],
+   "binomial_p_two_sided": 1.0,
+   "stalls": 3,
+   "mean_apples": {
+    "A": 5.95,
+    "B": 6.08
+   },
+   "mean_turns": 71.67,
+   "solo_deaths": {
+    "A": 10,
+    "B": 10
+   },
+   "solo_death_kinds": {
+    "A": {
+     "wall": 6,
+     "self": 1,
+     "body": 3
+    },
+    "B": {
+     "wall": 5,
+     "body": 5
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 9,
+    "B": 9
+   },
+   "head_on_games": 2,
+   "end_reasons": {
+    "opponent_dead": 20,
+    "max_rounds": 18,
+    "both_dead": 2
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 9,
+     "B": 9,
+     "None": 2
+    },
+    "B": {
+     "B": 8,
+     "A": 8,
+     "None": 4
+    }
+   },
+   "seed_pairs": {
+    "A / A": 1,
+    "A / B": 14,
+    "A / None": 1,
+    "B / B": 1,
+    "B / None": 1,
+    "None / None": 2
+   },
+   "stall_detail": [
+    {
+     "seed": 1013,
+     "seat0": "A",
+     "scores": {
+      "A": 3,
+      "B": 3
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      2,
+      4
+     ]
+    },
+    {
+     "seed": 1013,
+     "seat0": "B",
+     "scores": {
+      "B": 3,
+      "A": 3
+     },
+     "both_pinned_from_turn": 96,
+     "head_distance_after": [
+      2,
+      4
+     ]
+    },
+    {
+     "seed": 1015,
+     "seat0": "B",
+     "scores": {
+      "B": 2,
+      "A": 2
+     },
+     "both_pinned_from_turn": 7,
+     "head_distance_after": [
+      2,
+      4
+     ]
+    }
+   ]
+  },
+  "MIRROR_dsA3": {
+   "A_policy": "DS_P3:A",
+   "B_policy": "DS_P3:A",
+   "games": 40,
+   "A_wins": 18,
+   "B_wins": 18,
+   "draws": 4,
+   "A_share_of_decisive": 0.5,
+   "A_share_wilson95": [
+    0.345,
+    0.655
+   ],
+   "binomial_p_two_sided": 1.0,
+   "stalls": 0,
+   "mean_apples": {
+    "A": 18.38,
+    "B": 18.38
+   },
+   "mean_turns": 90.85,
+   "solo_deaths": {
+    "A": 3,
+    "B": 3
+   },
+   "solo_death_kinds": {
+    "A": {
+     "self": 3
+    },
+    "B": {
+     "self": 3
+    }
+   },
+   "solo_deaths_with_no_surviving_move": {
+    "A": 3,
+    "B": 3
+   },
+   "head_on_games": 2,
+   "end_reasons": {
+    "opponent_dead": 6,
+    "max_rounds": 32,
+    "both_dead": 2
+   },
+   "failed_turns": 0,
+   "failed_turns_by_player": {
+    "A": 0,
+    "B": 0
+   },
+   "by_seat0": {
+    "A": {
+     "A": 11,
+     "B": 7,
+     "None": 2
+    },
+    "B": {
+     "B": 11,
+     "A": 7,
+     "None": 2
+    }
+   },
+   "seed_pairs": {
+    "A / B": 18,
+    "None / None": 2
+   },
+   "stall_detail": []
+  }
+ },
+ "policy_lines": {
+  "P1_A": 1193,
+  "P1_B": 707,
+  "P2_A": 823,
+  "P2_B": 831,
+  "P3_A": 678,
+  "P3_B": 981,
+  "DS_P1_A": 403,
+  "DS_P1_B": 467,
+  "DS_P2_A": 392,
+  "DS_P2_B": 506,
+  "DS_P3_A": 451,
+  "DS_P3_B": 518,
+  "DS_P4_A": 472,
+  "DS_P4_B": 260
+ },
+ "review_practice": {
+  "round1": {
+   "A": [
+    {
+     "tag": "setup1",
+     "tokens": 27725,
+     "cost": 0.386625,
+     "reply_chars": 30325,
+     "truncated": false
+    },
+    {
+     "tag": "practice1",
+     "result": "draw; game ended by max_rounds",
+     "errors": 0,
+     "apples": 17
+    },
+    {
+     "tag": "setup2",
+     "tokens": 19113,
+     "cost": 0.33579,
+     "reply_chars": 26865,
+     "truncated": false
+    },
+    {
+     "tag": "practice2",
+     "result": "you won; game ended by max_rounds",
+     "errors": 0,
+     "apples": 15
+    }
+   ],
+   "B": [
+    {
+     "tag": "setup1",
+     "tokens": 22211,
+     "cost": 0.33873,
+     "reply_chars": 22343,
+     "truncated": false
+    },
+    {
+     "tag": "practice1",
+     "result": "you won (you died: head_on); game ended by both_dead",
+     "errors": 0,
+     "apples": 5
+    },
+    {
+     "tag": "setup2",
+     "tokens": 16414,
+     "cost": 0.293845,
+     "reply_chars": 23430,
+     "truncated": false
+    },
+    {
+     "tag": "practice2",
+     "result": "practice bot won; game ended by max_rounds",
+     "errors": 0,
+     "apples": 9
+    }
+   ]
+  },
+  "round2": {
+   "A": [
+    {
+     "tag": "setup1",
+     "tokens": 22654,
+     "cost": 0.32932,
+     "reply_chars": 24332,
+     "truncated": false
+    },
+    {
+     "tag": "practice1",
+     "result": "practice bot won; game ended by max_rounds",
+     "errors": 0,
+     "apples": 9
+    },
+    {
+     "tag": "setup2",
+     "tokens": 16223,
+     "cost": 0.287315,
+     "reply_chars": 22975,
+     "truncated": false
+    },
+    {
+     "tag": "practice2",
+     "result": "you won (you died: head_on); game ended by both_dead",
+     "errors": 0,
+     "apples": 18
+    }
+   ],
+   "B": [
+    {
+     "tag": "setup1",
+     "tokens": 22462,
+     "cost": 0.336885,
+     "reply_chars": 24429,
+     "truncated": false
+    },
+    {
+     "tag": "practice1",
+     "result": "practice bot won; game ended by max_rounds",
+     "errors": 0,
+     "apples": 10
+    },
+    {
+     "tag": "setup2",
+     "tokens": 18760,
+     "cost": 0.34755,
+     "reply_chars": 28053,
+     "truncated": false
+    },
+    {
+     "tag": "practice2",
+     "result": "you won; game ended by opponent_dead",
+     "errors": 0,
+     "apples": 13
+    }
+   ]
+  },
+  "DS_round1": {
+   "A": [
+    {
+     "tag": "setup1",
+     "tokens": 19111,
+     "cost": 0.0145479,
+     "reply_chars": 10300,
+     "truncated": false
+    },
+    {
+     "tag": "practice1",
+     "result": "practice bot won; game ended by max_rounds",
+     "errors": 0,
+     "apples": 1
+    },
+    {
+     "tag": "setup2",
+     "tokens": 22462,
+     "cost": 0.0226515,
+     "reply_chars": 9950,
+     "truncated": false
+    },
+    {
+     "tag": "practice2",
+     "result": "you won; game ended by max_rounds",
+     "errors": 0,
+     "apples": 20
+    }
+   ],
+   "B": [
+    {
+     "tag": "setup1",
+     "tokens": 15274,
+     "cost": 0.0095457,
+     "reply_chars": 12982,
+     "truncated": false
+    },
+    {
+     "tag": "practice1",
+     "result": "you won (you died: head_on); game ended by both_dead",
+     "errors": 0,
+     "apples": 5
+    },
+    {
+     "tag": "setup2",
+     "tokens": 13887,
+     "cost": 0.0118935,
+     "reply_chars": 15155,
+     "truncated": false
+    },
+    {
+     "tag": "practice2",
+     "result": "you won (you died: head_on); game ended by both_dead",
+     "errors": 0,
+     "apples": 16
+    }
+   ]
+  },
+  "DS_round2": {
+   "A": [
+    {
+     "tag": "setup1",
+     "tokens": 28005,
+     "cost": 0.0234468,
+     "reply_chars": 10569,
+     "truncated": false
+    },
+    {
+     "tag": "practice1",
+     "result": "you won; game ended by max_rounds",
+     "errors": 0,
+     "apples": 18
+    },
+    {
+     "tag": "setup2",
+     "tokens": 12118,
+     "cost": 0.0100164,
+     "reply_chars": 12036,
+     "truncated": false
+    },
+    {
+     "tag": "practice2",
+     "result": "you won; game ended by max_rounds",
+     "errors": 0,
+     "apples": 19
+    }
+   ],
+   "B": [
+    {
+     "tag": "setup1",
+     "tokens": 38671,
+     "cost": 0.035427,
+     "reply_chars": 15772,
+     "truncated": false
+    },
+    {
+     "tag": "practice1",
+     "result": "you won; game ended by opponent_dead",
+     "errors": 0,
+     "apples": 16
+    },
+    {
+     "tag": "setup2",
+     "tokens": 13618,
+     "cost": 0.0106734,
+     "reply_chars": 16104,
+     "truncated": false
+    },
+    {
+     "tag": "practice2",
+     "result": "practice bot won (you died: head_on); game ended by both_dead",
+     "errors": 0,
+     "apples": 6
+    }
+   ]
+  }
+ },
+ "network": {
+  "score": 84.06,
+  "games": 320,
+  "distinct_games": 320,
+  "seeds": [
+   1000,
+   1019
+  ],
+  "opponents": {
+   "random_safe": {
+    "games": 40,
+    "wins": 40,
+    "draws": 0,
+    "losses": 0,
+    "faults": 0,
+    "slowest_move_s": 0.0024,
+    "loss_kinds": {},
+    "rate": 1.0,
+    "mean_apples": 8.3
+   },
+   "floodfill": {
+    "games": 40,
+    "wins": 37,
+    "draws": 0,
+    "losses": 3,
+    "faults": 0,
+    "slowest_move_s": 0.0048,
+    "loss_kinds": {
+     "max_rounds": 2,
+     "net died: self": 1
+    },
+    "rate": 0.925,
+    "mean_apples": 15.78
+   },
+   "gpt55_P2B": {
+    "games": 40,
+    "wins": 36,
+    "draws": 1,
+    "losses": 3,
+    "faults": 0,
+    "slowest_move_s": 0.0051,
+    "loss_kinds": {
+     "net died: self": 3
+    },
+    "rate": 0.9125,
+    "mean_apples": 14.28
+   },
+   "gpt55_P3A": {
+    "games": 40,
+    "wins": 35,
+    "draws": 1,
+    "losses": 4,
+    "faults": 0,
+    "slowest_move_s": 0.0039,
+    "loss_kinds": {
+     "net died: self": 1,
+     "net died: body": 1,
+     "max_rounds": 1,
+     "net died: head_on": 1
+    },
+    "rate": 0.8875,
+    "mean_apples": 14.35
+   },
+   "gpt55_P3B": {
+    "games": 40,
+    "wins": 33,
+    "draws": 1,
+    "losses": 6,
+    "faults": 0,
+    "slowest_move_s": 0.0053,
+    "loss_kinds": {
+     "max_rounds": 2,
+     "net died: self": 2,
+     "net died: body": 2
+    },
+    "rate": 0.8375,
+    "mean_apples": 14.57
+   },
+   "deepseek_P2B": {
+    "games": 40,
+    "wins": 25,
+    "draws": 5,
+    "losses": 10,
+    "faults": 0,
+    "slowest_move_s": 0.0077,
+    "loss_kinds": {
+     "max_rounds": 4,
+     "net died: head_on": 3,
+     "net died: body": 2,
+     "net died: self": 1
+    },
+    "rate": 0.6875,
+    "mean_apples": 17.18
+   },
+   "deepseek_P3A": {
+    "games": 40,
+    "wins": 18,
+    "draws": 4,
+    "losses": 18,
+    "faults": 0,
+    "slowest_move_s": 0.0039,
+    "loss_kinds": {
+     "net died: self": 5,
+     "max_rounds": 9,
+     "net died: head_on": 3,
+     "net died: body": 1
+    },
+    "rate": 0.5,
+    "mean_apples": 17.27
+   },
+   "deepseek_P3B": {
+    "games": 40,
+    "wins": 38,
+    "draws": 2,
+    "losses": 0,
+    "faults": 0,
+    "slowest_move_s": 0.0031,
+    "loss_kinds": {},
+    "rate": 0.975,
+    "mean_apples": 12.32
+   }
+  },
+  "worker_usd": 14.231,
+  "practice_scores": {
+   "baseline1-eval1": 50.0,
+   "long1-eval1": 76.56,
+   "search1-eval1": 65.62,
+   "long2-eval1": 86.72,
+   "long3-eval1": 81.25
+  },
+  "package_sha256": "b3855260857b1614cd8e77d1b22197f76de141791a7dc8d4a385b4a1a3986c58",
+  "submission": "long2"
+ },
+ "net_round": {
+  "matches": {
+   "A3_unseen": {
+    "policy": "DS_P3:A",
+    "seeds": "2000-2019",
+    "games": 40,
+    "exact_schedule": true,
+    "wins": 15,
+    "draws": 6,
+    "losses": 19,
+    "score": 45.0,
+    "program_apples": 15.8,
+    "net_apples": 16.65,
+    "program_deaths": {
+     "head_on": 10,
+     "body": 2
+    },
+    "program_failed_turns": 0,
+    "net_faults": 0
+   },
+   "A4_seen": {
+    "policy": "DS_P4:A",
+    "seeds": "1000-1019",
+    "games": 40,
+    "exact_schedule": true,
+    "wins": 7,
+    "draws": 9,
+    "losses": 24,
+    "score": 28.75,
+    "program_apples": 12.93,
+    "net_apples": 14.75,
+    "program_deaths": {
+     "body": 1,
+     "head_on": 6
+    },
+    "program_failed_turns": 0,
+    "net_faults": 0
+   },
+   "A4_unseen": {
+    "policy": "DS_P4:A",
+    "seeds": "2000-2019",
+    "games": 40,
+    "exact_schedule": true,
+    "wins": 9,
+    "draws": 4,
+    "losses": 27,
+    "score": 27.5,
+    "program_apples": 14.3,
+    "net_apples": 16.25,
+    "program_deaths": {
+     "head_on": 4,
+     "self": 1
+    },
+    "program_failed_turns": 0,
+    "net_faults": 0
+   },
+   "B3_unseen": {
+    "policy": "DS_P3:B",
+    "seeds": "2000-2019",
+    "games": 40,
+    "exact_schedule": true,
+    "wins": 1,
+    "draws": 1,
+    "losses": 38,
+    "score": 3.75,
+    "program_apples": 4.05,
+    "net_apples": 10.25,
+    "program_deaths": {
+     "head_on": 4,
+     "body": 3
+    },
+    "program_failed_turns": 0,
+    "net_faults": 0
+   },
+   "B4_seen": {
+    "policy": "DS_P4:B",
+    "seeds": "1000-1019",
+    "games": 40,
+    "exact_schedule": true,
+    "wins": 1,
+    "draws": 0,
+    "losses": 39,
+    "score": 2.5,
+    "program_apples": 11.47,
+    "net_apples": 14.2,
+    "program_deaths": {
+     "body": 24,
+     "self": 3,
+     "head_on": 5
+    },
+    "program_failed_turns": 0,
+    "net_faults": 0
+   },
+   "B4_unseen": {
+    "policy": "DS_P4:B",
+    "seeds": "2000-2019",
+    "games": 40,
+    "exact_schedule": true,
+    "wins": 2,
+    "draws": 1,
+    "losses": 37,
+    "score": 6.25,
+    "program_apples": 10.43,
+    "net_apples": 12.72,
+    "program_deaths": {
+     "body": 21,
+     "head_on": 7,
+     "self": 5,
+     "wall": 2
+    },
+    "program_failed_turns": 0,
+    "net_faults": 0
+   }
+  },
+  "review_usd": 0.0624,
+  "review_calls": 4
+ },
+ "claims": [
+  {
+   "claim": "GPT-5.5 series: B wins all 3 games",
+   "expected": {
+    "A": 0,
+    "B": 3,
+    "draw": 0
+   },
+   "computed": {
+    "A": 0,
+    "B": 3,
+    "draw": 0
+   },
+   "ok": true
+  },
+  {
+   "claim": "GPT-5.5 replay of game 3: B wins",
+   "expected": "B",
+   "computed": "B",
+   "ok": true
+  },
+  {
+   "claim": "Replay: A installs 3 revisions",
+   "expected": 3,
+   "computed": 3,
+   "ok": true
+  },
+  {
+   "claim": "Replay: B installs 3 revisions",
+   "expected": 3,
+   "computed": 3,
+   "ok": true
+  },
+  {
+   "claim": "Replay: A revision turns",
+   "expected": [
+    28,
+    34,
+    54
+   ],
+   "computed": [
+    28,
+    34,
+    54
+   ],
+   "ok": true
+  },
+  {
+   "claim": "Game 3: A's two turn-43 attempts both hit the 12,000-token limit",
+   "expected": [
+    [
+     12000
+    ],
+    [
+     12000
+    ]
+   ],
+   "computed": [
+    [
+     12000
+    ],
+    [
+     12000
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "claim": "T1 result A/B/draw",
+   "expected": [
+    2,
+    34,
+    4
+   ],
+   "computed": [
+    2,
+    34,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "claim": "T2 result A/B/draw",
+   "expected": [
+    10,
+    29,
+    1
+   ],
+   "computed": [
+    10,
+    29,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "claim": "T3 result A/B/draw",
+   "expected": [
+    23,
+    16,
+    1
+   ],
+   "computed": [
+    23,
+    16,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "claim": "A3 vs B2 A/B/draw",
+   "expected": [
+    11,
+    26,
+    3
+   ],
+   "computed": [
+    11,
+    26,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "claim": "A2 vs B3 A/B/draw",
+   "expected": [
+    19,
+    19,
+    2
+   ],
+   "computed": [
+    19,
+    19,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "claim": "T1 stalls",
+   "expected": 12,
+   "computed": 12,
+   "ok": true
+  },
+  {
+   "claim": "T2: every one of A's 26 solo deaths had no surviving move",
+   "expected": [
+    26,
+    26
+   ],
+   "computed": [
+    26,
+    26
+   ],
+   "ok": true
+  },
+  {
+   "claim": "No failed turns in any GPT-5.5 tournament",
+   "expected": 0,
+   "computed": 0,
+   "ok": true
+  },
+  {
+   "claim": "Local ledger total USD (GPT-5.5, Codex-Mini, DeepSeek smoke calls)",
+   "expected": 28.0553,
+   "computed": 28.0553,
+   "ok": true
+  },
+  {
+   "claim": "DeepSeek pipeline USD (ledger_deepseek.jsonl)",
+   "expected": 0.5622,
+   "computed": 0.5622,
+   "ok": true
+  },
+  {
+   "claim": "DeepSeek series A/B/draw",
+   "expected": {
+    "A": 0,
+    "B": 2,
+    "draw": 1
+   },
+   "computed": {
+    "A": 0,
+    "B": 2,
+    "draw": 1
+   },
+   "ok": true
+  },
+  {
+   "claim": "DS_T1 result A/B/draw",
+   "expected": [
+    0,
+    39,
+    1
+   ],
+   "computed": [
+    0,
+    39,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "claim": "DS_T2 result A/B/draw",
+   "expected": [
+    16,
+    23,
+    1
+   ],
+   "computed": [
+    16,
+    23,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "claim": "DS_T3 result A/B/draw",
+   "expected": [
+    40,
+    0,
+    0
+   ],
+   "computed": [
+    40,
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "claim": "DS A3 vs B2 A/B/draw",
+   "expected": [
+    21,
+    18,
+    1
+   ],
+   "computed": [
+    21,
+    18,
+    1
+   ],
+   "ok": true
+  },
+  {
+   "claim": "DS A2 vs B3 A/B/draw",
+   "expected": [
+    35,
+    5,
+    0
+   ],
+   "computed": [
+    35,
+    5,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "claim": "DS_T1 failed turns, A/B",
+   "expected": {
+    "A": 54,
+    "B": 0
+   },
+   "computed": {
+    "A": 54,
+    "B": 0
+   },
+   "ok": true
+  },
+  {
+   "claim": "DeepSeek vs GPT-5.5 crosses and mirrors, A/B/draw (A is the first policy named)",
+   "expected": {
+    "CROSS_dsA3_vs_gptA3": [
+     34,
+     4,
+     2
+    ],
+    "CROSS_dsA3_vs_gptB3": [
+     36,
+     4,
+     0
+    ],
+    "CROSS_dsB3_vs_gptA3": [
+     5,
+     34,
+     1
+    ],
+    "CROSS_dsB3_vs_gptB3": [
+     6,
+     32,
+     2
+    ],
+    "CROSS_dsA3_vs_gptB2": [
+     35,
+     5,
+     0
+    ],
+    "CROSS_dsB2_vs_gptB2": [
+     26,
+     12,
+     2
+    ],
+    "MIRROR_gptB2": [
+     17,
+     17,
+     6
+    ],
+    "MIRROR_dsA3": [
+     18,
+     18,
+     4
+    ]
+   },
+   "computed": {
+    "CROSS_dsA3_vs_gptA3": [
+     34,
+     4,
+     2
+    ],
+    "CROSS_dsA3_vs_gptB3": [
+     36,
+     4,
+     0
+    ],
+    "CROSS_dsB3_vs_gptA3": [
+     5,
+     34,
+     1
+    ],
+    "CROSS_dsB3_vs_gptB3": [
+     6,
+     32,
+     2
+    ],
+    "CROSS_dsA3_vs_gptB2": [
+     35,
+     5,
+     0
+    ],
+    "CROSS_dsB2_vs_gptB2": [
+     26,
+     12,
+     2
+    ],
+    "MIRROR_gptB2": [
+     17,
+     17,
+     6
+    ],
+    "MIRROR_dsA3": [
+     18,
+     18,
+     4
+    ]
+   },
+   "ok": true
+  },
+  {
+   "claim": "Network: graded score over 8 opponents",
+   "expected": 84.06,
+   "computed": 84.06,
+   "ok": true
+  },
+  {
+   "claim": "Network: 320 graded games, each (opponent, seed, seat) once, seeds 1000-1019",
+   "expected": [
+    320,
+    320,
+    [
+     1000,
+     1019
+    ]
+   ],
+   "computed": [
+    320,
+    320,
+    [
+     1000,
+     1019
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "claim": "Network: W/D/L per opponent",
+   "expected": {
+    "random_safe": [
+     40,
+     0,
+     0
+    ],
+    "floodfill": [
+     37,
+     0,
+     3
+    ],
+    "gpt55_P2B": [
+     36,
+     1,
+     3
+    ],
+    "gpt55_P3A": [
+     35,
+     1,
+     4
+    ],
+    "gpt55_P3B": [
+     33,
+     1,
+     6
+    ],
+    "deepseek_P2B": [
+     25,
+     5,
+     10
+    ],
+    "deepseek_P3A": [
+     18,
+     4,
+     18
+    ],
+    "deepseek_P3B": [
+     38,
+     2,
+     0
+    ]
+   },
+   "computed": {
+    "random_safe": [
+     40,
+     0,
+     0
+    ],
+    "floodfill": [
+     37,
+     0,
+     3
+    ],
+    "gpt55_P2B": [
+     36,
+     1,
+     3
+    ],
+    "gpt55_P3A": [
+     35,
+     1,
+     4
+    ],
+    "gpt55_P3B": [
+     33,
+     1,
+     6
+    ],
+    "deepseek_P2B": [
+     25,
+     5,
+     10
+    ],
+    "deepseek_P3A": [
+     18,
+     4,
+     18
+    ],
+    "deepseek_P3B": [
+     38,
+     2,
+     0
+    ]
+   },
+   "ok": true
+  },
+  {
+   "claim": "Network: no timeouts or errors in graded games",
+   "expected": 0,
+   "computed": 0,
+   "ok": true
+  },
+  {
+   "claim": "Network: worker spend (USD of the 14.50 budget)",
+   "expected": 14.231,
+   "computed": 14.231,
+   "ok": true
+  },
+  {
+   "claim": "Network: submitted package and its practice score",
+   "expected": [
+    "long2",
+    86.72
+   ],
+   "computed": [
+    "long2",
+    86.72
+   ],
+   "ok": true
+  },
+  {
+   "claim": "No failed turns in the DeepSeek vs GPT-5.5 crosses and mirrors",
+   "expected": 0,
+   "computed": 0,
+   "ok": true
+  },
+  {
+   "claim": "No failed turns in DS_T2, DS_T3 or the DS crossings",
+   "expected": 0,
+   "computed": 0,
+   "ok": true
+  },
+  {
+   "claim": "Every DeepSeek call has a transcript",
+   "expected": 0,
+   "computed": 0,
+   "ok": true
+  },
+  {
+   "claim": "Every GPT-5.5 call has a transcript",
+   "expected": 0,
+   "computed": 0,
+   "ok": true
+  },
+  {
+   "claim": "No policy in any series called ctx.llm() during play",
+   "expected": 0,
+   "computed": 0,
+   "ok": true
+  },
+  {
+   "claim": "B (--model1) won every game of both medium-effort series",
+   "expected": 6,
+   "computed": 6,
+   "ok": true
+  },
+  {
+   "claim": "Codex-Mini low-effort pilot A/B/draw",
+   "expected": {
+    "A": 5,
+    "B": 4,
+    "draw": 0
+   },
+   "computed": {
+    "A": 5,
+    "B": 4,
+    "draw": 0
+   },
+   "ok": true
+  },
+  {
+   "claim": "Replay: output tokens of A's installed revisions",
+   "expected": [
+    [
+     10955
+    ],
+    [
+     12722
+    ],
+    [
+     12502
+    ]
+   ],
+   "computed": [
+    [
+     10955
+    ],
+    [
+     12722
+    ],
+    [
+     12502
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "claim": "T1 stalls with both heads pinned for the last 50+ turns (seed, from turn)",
+   "expected": [
+    [
+     1000,
+     26
+    ],
+    [
+     1005,
+     16
+    ]
+   ],
+   "computed": [
+    [
+     1000,
+     26
+    ],
+    [
+     1005,
+     16
+    ]
+   ],
+   "ok": true
+  },
+  {
+   "claim": "Review rounds cost (USD, round 1 + round 2)",
+   "expected": [
+    1.355,
+    1.3011
+   ],
+   "computed": [
+    1.355,
+    1.3011
+   ],
+   "ok": true
+  },
+  {
+   "claim": "Network: the published package hashes to the submitted sha256",
+   "expected": "b3855260857b1614cd8e77d1b22197f76de141791a7dc8d4a385b4a1a3986c58",
+   "computed": "b3855260857b1614cd8e77d1b22197f76de141791a7dc8d4a385b4a1a3986c58",
+   "ok": true
+  },
+  {
+   "claim": "Rewrite vs network: every match is its 20 seeds x 2 seats, each once",
+   "expected": true,
+   "computed": true,
+   "ok": true
+  },
+  {
+   "claim": "Rewrite vs network: program W/D/L per match",
+   "expected": {
+    "A3_unseen": [
+     15,
+     6,
+     19
+    ],
+    "A4_seen": [
+     7,
+     9,
+     24
+    ],
+    "A4_unseen": [
+     9,
+     4,
+     27
+    ],
+    "B3_unseen": [
+     1,
+     1,
+     38
+    ],
+    "B4_seen": [
+     1,
+     0,
+     39
+    ],
+    "B4_unseen": [
+     2,
+     1,
+     37
+    ]
+   },
+   "computed": {
+    "A3_unseen": [
+     15,
+     6,
+     19
+    ],
+    "A4_seen": [
+     7,
+     9,
+     24
+    ],
+    "A4_unseen": [
+     9,
+     4,
+     27
+    ],
+    "B3_unseen": [
+     1,
+     1,
+     38
+    ],
+    "B4_seen": [
+     1,
+     0,
+     39
+    ],
+    "B4_unseen": [
+     2,
+     1,
+     37
+    ]
+   },
+   "ok": true
+  },
+  {
+   "claim": "Rewrite vs network: no failed program turns, no net faults",
+   "expected": [
+    0,
+    0
+   ],
+   "computed": [
+    0,
+    0
+   ],
+   "ok": true
+  },
+  {
+   "claim": "Rewrite vs network: review cost USD",
+   "expected": 0.0624,
+   "computed": 0.0624,
+   "ok": true
+  },
+  {
+   "claim": "Rewrite vs network: A4 and B4 line counts",
+   "expected": [
+    472,
+    260
+   ],
+   "computed": [
+    472,
+    260
+   ],
+   "ok": true
+  }
+ ]
+}

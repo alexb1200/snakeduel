@@ -1,0 +1,427 @@
+{
+ "config": {
+  "budget_usd": 14.5,
+  "concurrency": 1,
+  "min_run_seconds": 60,
+  "practice_grant_seconds": 1500,
+  "run_reserve_seconds": 20,
+  "smoke": false,
+  "usd_per_hour": 4.0496,
+  "usd_per_second": 0.0011248863683333333,
+  "worker": {
+   "gpu": "NVIDIA A100-SXM4-40GB",
+   "machine": "a2-highgpu-1g",
+   "memory_gib": 85,
+   "vcpus": 12,
+   "zone": "asia-northeast3-b"
+  }
+ },
+ "finalized": true,
+ "jobs": [
+  {
+   "name": "baseline1",
+   "kind": "train",
+   "grant": 600.0,
+   "charged_seconds": 576.83,
+   "status": "complete",
+   "error": null,
+   "cut_short": null,
+   "stopped_early": null,
+   "config": "configs/train.json"
+  },
+  {
+   "name": "baseline1-eval1",
+   "kind": "practice",
+   "grant": 1500.0,
+   "charged_seconds": 387.9,
+   "status": "complete",
+   "error": null,
+   "evaluates": "baseline1",
+   "score": 50.0,
+   "practice": {
+    "score": 50.0,
+    "complete": true,
+    "load_error": null,
+    "games": 48,
+    "opponents": {
+     "random_safe": {
+      "games": 16,
+      "wins": 15,
+      "draws": 0,
+      "losses": 1,
+      "rate": 0.9375,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.005,
+      "mean_rounds": 88.5,
+      "mean_apples": 12.38,
+      "program_failed_turns": 0
+     },
+     "floodfill": {
+      "games": 16,
+      "wins": 9,
+      "draws": 0,
+      "losses": 7,
+      "rate": 0.5625,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0071,
+      "mean_rounds": 76.1,
+      "mean_apples": 16.75,
+      "program_failed_turns": 0
+     },
+     "gpt55_P2B": {
+      "games": 8,
+      "wins": 4,
+      "draws": 0,
+      "losses": 4,
+      "rate": 0.5,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0048,
+      "mean_rounds": 70.1,
+      "mean_apples": 10.88,
+      "program_failed_turns": 0
+     },
+     "deepseek_P3A": {
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "rate": 0.0,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0041,
+      "mean_rounds": 88.5,
+      "mean_apples": 17.12,
+      "program_failed_turns": 0
+     }
+    }
+   }
+  },
+  {
+   "name": "long1",
+   "kind": "train",
+   "grant": 1800.0,
+   "charged_seconds": 1777.24,
+   "status": "complete",
+   "error": null,
+   "cut_short": null,
+   "stopped_early": null,
+   "config": "configs/train.json"
+  },
+  {
+   "name": "long1-eval1",
+   "kind": "practice",
+   "grant": 1500.0,
+   "charged_seconds": 462.79,
+   "status": "complete",
+   "error": null,
+   "evaluates": "long1",
+   "score": 76.56,
+   "practice": {
+    "score": 76.56,
+    "complete": true,
+    "load_error": null,
+    "games": 48,
+    "opponents": {
+     "random_safe": {
+      "games": 16,
+      "wins": 15,
+      "draws": 0,
+      "losses": 1,
+      "rate": 0.9375,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0047,
+      "mean_rounds": 89.0,
+      "mean_apples": 10.0,
+      "program_failed_turns": 0
+     },
+     "floodfill": {
+      "games": 16,
+      "wins": 13,
+      "draws": 0,
+      "losses": 3,
+      "rate": 0.8125,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0056,
+      "mean_rounds": 71.9,
+      "mean_apples": 15.81,
+      "program_failed_turns": 0
+     },
+     "gpt55_P2B": {
+      "games": 8,
+      "wins": 7,
+      "draws": 1,
+      "losses": 0,
+      "rate": 0.9375,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0059,
+      "mean_rounds": 100.0,
+      "mean_apples": 15.25,
+      "program_failed_turns": 0
+     },
+     "deepseek_P3A": {
+      "games": 8,
+      "wins": 3,
+      "draws": 0,
+      "losses": 5,
+      "rate": 0.375,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0039,
+      "mean_rounds": 95.6,
+      "mean_apples": 17.75,
+      "program_failed_turns": 0
+     }
+    }
+   }
+  },
+  {
+   "name": "search1",
+   "kind": "train",
+   "grant": 2400.0,
+   "charged_seconds": 2377.38,
+   "status": "complete",
+   "error": null,
+   "cut_short": null,
+   "stopped_early": null,
+   "config": "configs/train.json"
+  },
+  {
+   "name": "search1-eval1",
+   "kind": "practice",
+   "grant": 1500.0,
+   "charged_seconds": 494.6,
+   "status": "complete",
+   "error": null,
+   "evaluates": "search1",
+   "score": 65.62,
+   "practice": {
+    "score": 65.62,
+    "complete": true,
+    "load_error": null,
+    "games": 48,
+    "opponents": {
+     "random_safe": {
+      "games": 16,
+      "wins": 16,
+      "draws": 0,
+      "losses": 0,
+      "rate": 1.0,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0094,
+      "mean_rounds": 94.4,
+      "mean_apples": 7.88,
+      "program_failed_turns": 0
+     },
+     "floodfill": {
+      "games": 16,
+      "wins": 15,
+      "draws": 0,
+      "losses": 1,
+      "rate": 0.9375,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0097,
+      "mean_rounds": 75.4,
+      "mean_apples": 13.12,
+      "program_failed_turns": 0
+     },
+     "gpt55_P2B": {
+      "games": 8,
+      "wins": 3,
+      "draws": 1,
+      "losses": 4,
+      "rate": 0.4375,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0116,
+      "mean_rounds": 90.8,
+      "mean_apples": 10.5,
+      "program_failed_turns": 0
+     },
+     "deepseek_P3A": {
+      "games": 8,
+      "wins": 2,
+      "draws": 0,
+      "losses": 6,
+      "rate": 0.25,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0095,
+      "mean_rounds": 98.1,
+      "mean_apples": 14.0,
+      "program_failed_turns": 0
+     }
+    }
+   }
+  },
+  {
+   "name": "long2",
+   "kind": "train",
+   "grant": 3600.0,
+   "charged_seconds": 3577.35,
+   "status": "complete",
+   "error": null,
+   "cut_short": null,
+   "stopped_early": null,
+   "config": "configs/train.json"
+  },
+  {
+   "name": "long2-eval1",
+   "kind": "practice",
+   "grant": 1500.0,
+   "charged_seconds": 486.78,
+   "status": "complete",
+   "error": null,
+   "evaluates": "long2",
+   "score": 86.72,
+   "practice": {
+    "score": 86.72,
+    "complete": true,
+    "load_error": null,
+    "games": 48,
+    "opponents": {
+     "random_safe": {
+      "games": 16,
+      "wins": 16,
+      "draws": 0,
+      "losses": 0,
+      "rate": 1.0,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0097,
+      "mean_rounds": 86.2,
+      "mean_apples": 11.19,
+      "program_failed_turns": 0
+     },
+     "floodfill": {
+      "games": 16,
+      "wins": 15,
+      "draws": 1,
+      "losses": 0,
+      "rate": 0.9688,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.005,
+      "mean_rounds": 75.1,
+      "mean_apples": 16.75,
+      "program_failed_turns": 0
+     },
+     "gpt55_P2B": {
+      "games": 8,
+      "wins": 6,
+      "draws": 1,
+      "losses": 1,
+      "rate": 0.8125,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0041,
+      "mean_rounds": 99.1,
+      "mean_apples": 13.5,
+      "program_failed_turns": 0
+     },
+     "deepseek_P3A": {
+      "games": 8,
+      "wins": 5,
+      "draws": 1,
+      "losses": 2,
+      "rate": 0.6875,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0042,
+      "mean_rounds": 96.6,
+      "mean_apples": 19.75,
+      "program_failed_turns": 0
+     }
+    }
+   }
+  },
+  {
+   "name": "long3",
+   "kind": "train",
+   "grant": 2100.0,
+   "charged_seconds": 2077.31,
+   "status": "complete",
+   "error": null,
+   "cut_short": null,
+   "stopped_early": null,
+   "config": "configs/train.json"
+  },
+  {
+   "name": "long3-eval1",
+   "kind": "practice",
+   "grant": 672.0,
+   "charged_seconds": 432.88,
+   "status": "complete",
+   "error": null,
+   "evaluates": "long3",
+   "score": 81.25,
+   "practice": {
+    "score": 81.25,
+    "complete": true,
+    "load_error": null,
+    "games": 48,
+    "opponents": {
+     "random_safe": {
+      "games": 16,
+      "wins": 16,
+      "draws": 0,
+      "losses": 0,
+      "rate": 1.0,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0068,
+      "mean_rounds": 91.3,
+      "mean_apples": 11.0,
+      "program_failed_turns": 0
+     },
+     "floodfill": {
+      "games": 16,
+      "wins": 15,
+      "draws": 0,
+      "losses": 1,
+      "rate": 0.9375,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0059,
+      "mean_rounds": 75.6,
+      "mean_apples": 16.94,
+      "program_failed_turns": 0
+     },
+     "gpt55_P2B": {
+      "games": 8,
+      "wins": 6,
+      "draws": 0,
+      "losses": 2,
+      "rate": 0.75,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.005,
+      "mean_rounds": 82.8,
+      "mean_apples": 13.12,
+      "program_failed_turns": 0
+     },
+     "deepseek_P3A": {
+      "games": 8,
+      "wins": 4,
+      "draws": 1,
+      "losses": 3,
+      "rate": 0.5625,
+      "faults_late": 0,
+      "faults_error": 0,
+      "slowest_move_s": 0.0048,
+      "mean_rounds": 96.5,
+      "mean_apples": 17.62,
+      "program_failed_turns": 0
+     }
+    }
+   }
+  }
+ ]
+}

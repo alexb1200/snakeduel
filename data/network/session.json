@@ -1,0 +1,19 @@
+{
+ "model": "openrouter/deepseek/deepseek-v4.1-flash-1017",
+ "agent": "terminus-2",
+ "status": "researched",
+ "closed_by": "researcher",
+ "finalized": true,
+ "researcher_steps": 1,
+ "budget_mode": "usd",
+ "research_usd": 14.5,
+ "allocation_used_fraction": 0.9814,
+ "model_usage": {
+  "cost_usd": 0.6055542479999995,
+  "n_cache_tokens": 36855808,
+  "n_input_tokens": 37078374,
+  "n_output_tokens": 264708
+ },
+ "hardware": "one NVIDIA A100 40GB with 12 vCPUs and 85 GiB (GCP a2-highgpu-1g, on-demand, $4.0496 an hour), for training runs and practice alike. Recorded override of the repository default L40S: the operator chose the A100; GCP offers no L40S",
+ "wall_seconds": 18000.0
+}

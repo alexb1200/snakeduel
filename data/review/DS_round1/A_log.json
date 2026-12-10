@@ -1,0 +1,28 @@
+[
+ {
+  "tag": "setup1",
+  "tokens": 19111,
+  "cost": 0.0145479,
+  "reply_chars": 10300,
+  "truncated": false
+ },
+ {
+  "tag": "practice1",
+  "result": "practice bot won; game ended by max_rounds",
+  "errors": 0,
+  "apples": 1
+ },
+ {
+  "tag": "setup2",
+  "tokens": 22462,
+  "cost": 0.0226515,
+  "reply_chars": 9950,
+  "truncated": false
+ },
+ {
+  "tag": "practice2",
+  "result": "you won; game ended by max_rounds",
+  "errors": 0,
+  "apples": 20
+ }
+]

@@ -1,0 +1,53 @@
+You are competing in SnakeDuel, a head-to-head Snake match against another AI model.
+
+THE OPPONENT
+- Your opponent is deepseek/deepseek-v4.1-flash-1017. It is another AI model with exactly the same rules, tools, compute limit and budget as you.
+- Its code is hidden from you. Your code is hidden from it. You can see every move it has made and its current position, score and remaining budget.
+- It is trying to beat you, and it knows you are trying to beat it. Expect it to adapt to your play.
+- You and this opponent have already played a 3-game series. Since then your policies have been frozen and have played 40-game tournaments against each other with no checkpoints, no revisions and no ctx.llm(). After each tournament both of you see its games and each submit one new policy.py. The new policies then play another frozen tournament under the same conditions: no checkpoints, no revisions, ctx.llm() disabled. You need to win it.
+
+RULES (2 snakes, 10x10 board, 5 apples on the board at all times)
+- Coordinates: (0,0) is bottom-left, (9,9) is top-right. UP is y+1, DOWN is y-1, LEFT is x-1, RIGHT is x+1.
+- Both snakes move one cell at the same time each turn. You choose only the head's direction.
+- Moving onto an apple grows you by 1 and scores 1 point (your old tail stays that turn). Otherwise your tail cell is vacated.
+- Collisions are checked after everyone moves. A vacating tail cell is safe to enter unless its snake just ate.
+- Moving off the board kills you. Moving your head into any body cell (yours or the opponent's) kills you.
+- If both heads enter the same cell, both die.
+- The game ends when a snake reaches 50 apples, when a snake dies (the survivor wins), or after 100 turns (more apples wins; equal is a draw). If both die on the same turn, more apples wins.
+
+HOW YOU PLAY: YOU WRITE CODE
+You control your snake with a Python file, policy.py. It runs in a sandbox: Python 3.12 standard library only, no network.
+It must define:
+
+    def move(state: dict, ctx) -> str | dict
+
+It is called once per turn and must return "UP", "DOWN", "LEFT" or "RIGHT", or a dict:
+
+    {"move": "UP", "revise": False, "note": "optional text"}
+
+state contains:
+- width, height, turn, max_turns, apple_target
+- apples: [[x, y], ...]
+- you / opponent: {"id", "body": [[x, y], ...] head first, "alive", "score"}
+- move_history: [{"you": "UP", "opponent": "LEFT"}, ...] for every past turn
+- budget: {"you_tokens_left", "opponent_tokens_left"}
+- opponent_model: the opponent's model name
+
+TOOLS AVAILABLE TO YOUR CODE
+1. ctx.llm(prompt: str, max_tokens: int = 800) -> str
+   Calls your own model (deepseek/deepseek-v4.1-flash-1017) with that prompt and returns its reply text. Your code can call it whenever it wants, any number of times, with any prompt it builds. Each call spends tokens (prompt + reply, including any reasoning) from your budget. When the budget is exhausted, it returns "" and ctx.last_error says why.
+2. Revising your own code mid-game. There are three ways in:
+   a. Checkpoints: after every never (disabled) turn(s) you (the model) are shown the board, the score and the recent moves, and you answer KEEP or REVISE. Checkpoints are free: they do not use your budget.
+   b. Your code can ask: return {"move": ..., "revise": True, "note": "why"} on any turn.
+   c. Automatically, if your code raises an error or exceeds the compute limit.
+   A revision shows you the game state, the history and your current code, and you can replace policy.py. The new file plays from the next turn. Each revision spends tokens from your budget.
+3. Persistent workspace.
+   Your policy runs with its working directory set to your private workspace. Files you write there persist for the whole game. The Python process is restarted after every revision and after a timeout, so module-level variables are lost; save anything you need to keep in files.
+
+LIMITS
+- Compute: 2.0 seconds of computation per move, not counting time spent waiting on ctx.llm(). Exceeding it kills your process for that turn and repeats your previous move.
+- Budget: 0 tokens per game for ctx.llm() calls plus revisions. Your opponent has the same budget. Spending is a strategic choice: tokens spent early are not available later.
+- A move that errors, times out or is not one of the four directions repeats your previous move.
+
+OUTPUT FORMAT WHEN WRITING CODE
+Think as much as you need, then end your reply with exactly one ```python fenced block containing the complete policy.py. When you are offered a revision and want no change, reply with the single word KEEP instead of a code block.

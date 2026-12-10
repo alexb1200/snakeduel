@@ -1,0 +1,1112 @@
+{
+ "models": [
+  "openai/gpt-5.1-codex-mini",
+  "openai/gpt-5.1-codex-mini"
+ ],
+ "config": {
+  "width": 10,
+  "height": 10,
+  "max_rounds": 100,
+  "seed": 200,
+  "compute_s": 2.0,
+  "game_tokens": 150000,
+  "game_usd": 0.25,
+  "setup_tokens": 60000,
+  "backend": "docker"
+ },
+ "winner": 1,
+ "winner_model": "openai/gpt-5.1-codex-mini",
+ "end_reason": "opponent_dead",
+ "rounds": 31,
+ "start": [
+  [
+   0,
+   5
+  ],
+  [
+   2,
+   6
+  ]
+ ],
+ "snakes": [
+  {
+   "model": "openai/gpt-5.1-codex-mini",
+   "score": 6,
+   "alive": false,
+   "death_reason": "body",
+   "setup_ok": true,
+   "setup_tokens": 18854,
+   "setup_usd": 0.02744,
+   "game_tokens": 0,
+   "game_usd": 0.0,
+   "checkpoint_usd": 0.00963,
+   "checkpoints": 30,
+   "ctx_llm_calls": 0,
+   "errors": 0,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 0,
+   "auto_revisions": 0,
+   "installed": 0
+  },
+  {
+   "model": "openai/gpt-5.1-codex-mini",
+   "score": 1,
+   "alive": true,
+   "death_reason": null,
+   "setup_ok": true,
+   "setup_tokens": 18705,
+   "setup_usd": 0.0276,
+   "game_tokens": 36862,
+   "game_usd": 0.04611,
+   "checkpoint_usd": 0.01927,
+   "checkpoints": 30,
+   "ctx_llm_calls": 0,
+   "errors": 1,
+   "timeouts": 0,
+   "revise_requests": 0,
+   "checkpoint_revises": 5,
+   "auto_revisions": 0,
+   "installed": 5
+  }
+ ],
+ "agent_log": [
+  [
+   {
+    "tag": "setup1",
+    "tokens": 2486,
+    "cost": 0.00269747,
+    "reply_chars": 1865
+   },
+   {
+    "tag": "practice1",
+    "result": "you won; game ended by opponent_dead",
+    "errors": 0,
+    "apples": 5
+   },
+   {
+    "tag": "setup2",
+    "tokens": 10638,
+    "cost": 0.01792347,
+    "reply_chars": 4993
+   },
+   {
+    "tag": "practice2",
+    "result": "practice bot won (you died: body); game ended by opponent_dead",
+    "errors": 0,
+    "apples": 2
+   },
+   {
+    "tag": "setup3",
+    "tokens": 5730,
+    "cost": 0.00682297,
+    "reply_chars": 5515
+   },
+   {
+    "tag": "practice3",
+    "result": "practice bot won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 10
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 2645,
+    "cost": 0.00072075,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t2",
+    "tokens": 2662,
+    "cost": 0.00074075,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t3",
+    "tokens": 2690,
+    "cost": 0.00027587,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t4",
+    "tokens": 2666,
+    "cost": 0.00021387,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t5",
+    "tokens": 2657,
+    "cost": 0.00018362,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t6",
+    "tokens": 2707,
+    "cost": 0.00026962,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t7",
+    "tokens": 2753,
+    "cost": 0.00085275,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t8",
+    "tokens": 2693,
+    "cost": 0.00021012,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t9",
+    "tokens": 2710,
+    "cost": 0.00023012,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t10",
+    "tokens": 2717,
+    "cost": 0.00023187,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t11",
+    "tokens": 2728,
+    "cost": 0.00023812,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t12",
+    "tokens": 2749,
+    "cost": 0.00026962,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t13",
+    "tokens": 2741,
+    "cost": 0.00023787,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t14",
+    "tokens": 2759,
+    "cost": 0.00025812,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t15",
+    "tokens": 2758,
+    "cost": 0.00024212,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t16",
+    "tokens": 2778,
+    "cost": 0.00026812,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t17",
+    "tokens": 2783,
+    "cost": 0.00026412,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t18",
+    "tokens": 2771,
+    "cost": 0.00022787,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t19",
+    "tokens": 2774,
+    "cost": 0.00022337,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t20",
+    "tokens": 2785,
+    "cost": 0.00022612,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t21",
+    "tokens": 2844,
+    "cost": 0.00034412,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t22",
+    "tokens": 2787,
+    "cost": 0.00022662,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t23",
+    "tokens": 2859,
+    "cost": 0.00037062,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t24",
+    "tokens": 2798,
+    "cost": 0.00024862,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t25",
+    "tokens": 2786,
+    "cost": 0.00022812,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t26",
+    "tokens": 2846,
+    "cost": 0.00034987,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t27",
+    "tokens": 2869,
+    "cost": 0.00039237,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t28",
+    "tokens": 2786,
+    "cost": 0.00022637,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t29",
+    "tokens": 2908,
+    "cost": 0.00046862,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t30",
+    "tokens": 2869,
+    "cost": 0.00039062,
+    "reply_chars": 4
+   }
+  ],
+  [
+   {
+    "tag": "setup1",
+    "tokens": 1709,
+    "cost": 0.00114347,
+    "reply_chars": 1923
+   },
+   {
+    "tag": "practice1",
+    "result": "you won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 17
+   },
+   {
+    "tag": "setup2",
+    "tokens": 9293,
+    "cost": 0.01519847,
+    "reply_chars": 3796
+   },
+   {
+    "tag": "practice2",
+    "result": "practice bot won (you died: head_on); game ended by both_dead",
+    "errors": 0,
+    "apples": 5
+   },
+   {
+    "tag": "setup3",
+    "tokens": 7703,
+    "cost": 0.01125547,
+    "reply_chars": 4252
+   },
+   {
+    "tag": "practice3",
+    "result": "practice bot won; game ended by max_rounds",
+    "errors": 0,
+    "apples": 0
+   },
+   {
+    "tag": "checkpoint_t1",
+    "tokens": 2338,
+    "cost": 0.00064575,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t2",
+    "tokens": 2408,
+    "cost": 0.00077175,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t3",
+    "tokens": 2366,
+    "cost": 0.00022319,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t4",
+    "tokens": 2345,
+    "cost": 0.00016719,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t5",
+    "tokens": 2357,
+    "cost": 0.00017894,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t6",
+    "tokens": 2433,
+    "cost": 0.0007675,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t7",
+    "tokens": 2401,
+    "cost": 0.00023719,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t8",
+    "tokens": 2409,
+    "cost": 0.00023744,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t9",
+    "tokens": 2440,
+    "cost": 0.00028544,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t10",
+    "tokens": 2514,
+    "cost": 0.00042119,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t11",
+    "tokens": 2400,
+    "cost": 0.00017744,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t12",
+    "tokens": 2920,
+    "cost": 0.00120694,
+    "reply_chars": 151
+   },
+   {
+    "tag": "chose_revise_t12",
+    "line": "REVISE: improve the decision logic to more aggressively pursue reachable apples while ensuring safe paths, to better compete for scoring opportunities."
+   },
+   {
+    "tag": "revise_t12_a1",
+    "tokens": 8687,
+    "cost": 0.01242419,
+    "reply_chars": 4219
+   },
+   {
+    "tag": "installed_t12",
+    "chars": 4206
+   },
+   {
+    "tag": "checkpoint_t13",
+    "tokens": 2656,
+    "cost": 0.00110675,
+    "reply_chars": 112
+   },
+   {
+    "tag": "chose_revise_t13",
+    "line": "REVISE: strengthen move selection with smarter BFS pathing and safety heuristics to catch apples and avoid traps"
+   },
+   {
+    "tag": "revise_t13_a1",
+    "tokens": 5321,
+    "cost": 0.00612525,
+    "reply_chars": 5060
+   },
+   {
+    "tag": "installed_t13",
+    "chars": 5047
+   },
+   {
+    "tag": "checkpoint_t14",
+    "tokens": 2802,
+    "cost": 0.0009525,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t15",
+    "tokens": 2992,
+    "cost": 0.00081162,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t16",
+    "tokens": 2777,
+    "cost": 0.00036762,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t17",
+    "tokens": 2812,
+    "cost": 0.0009305,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t18",
+    "tokens": 2758,
+    "cost": 0.00081025,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t19",
+    "tokens": 2826,
+    "cost": 0.00042887,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t20",
+    "tokens": 2804,
+    "cost": 0.00036562,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t21",
+    "tokens": 2787,
+    "cost": 0.00033162,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t22",
+    "tokens": 2844,
+    "cost": 0.00044212,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t23",
+    "tokens": 2761,
+    "cost": 0.00027612,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t24",
+    "tokens": 3022,
+    "cost": 0.00079812,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t25",
+    "tokens": 2968,
+    "cost": 0.00069362,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t26",
+    "tokens": 3292,
+    "cost": 0.00134337,
+    "reply_chars": 187
+   },
+   {
+    "tag": "chose_revise_t26",
+    "line": "REVISE: Add evaluation that compares our and the opponent\u2019s BFS path lengths to each apple so we avoid chasing apples the opponent can reach faster and reduce risky head-to-head contests."
+   },
+   {
+    "tag": "revise_t26_a1",
+    "tokens": 8742,
+    "cost": 0.01192853,
+    "reply_chars": 6656
+   },
+   {
+    "tag": "installed_t26",
+    "chars": 6643
+   },
+   {
+    "tag": "checkpoint_t27",
+    "tokens": 3283,
+    "cost": 0.00119875,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t28",
+    "tokens": 3377,
+    "cost": 0.00138675,
+    "reply_chars": 218
+   },
+   {
+    "tag": "chose_revise_t28",
+    "line": "REVISE: refine scoring to better value safe space and avoid risky head-to-head fights by penalizing moves that shrink reachable area or move adjacent to the opponent head, while still pursuing apples when clearly safe."
+   },
+   {
+    "tag": "revise_t28_a1",
+    "tokens": 7693,
+    "cost": 0.0090898,
+    "reply_chars": 6684
+   },
+   {
+    "tag": "installed_t28",
+    "chars": 6671
+   },
+   {
+    "tag": "checkpoint_t29",
+    "tokens": 3134,
+    "cost": 0.0008675,
+    "reply_chars": 4
+   },
+   {
+    "tag": "checkpoint_t30",
+    "tokens": 3399,
+    "cost": 0.0008343,
+    "reply_chars": 108
+   },
+   {
+    "tag": "chose_revise_t30",
+    "line": "REVISE: adjust heuristics to better prioritize nearby apples and avoid trapping ourselves so we can catch up"
+   },
+   {
+    "tag": "revise_t30_a1",
+    "tokens": 6419,
+    "cost": 0.00654355,
+    "reply_chars": 6527
+   },
+   {
+    "tag": "installed_t30",
+    "chars": 6514
+   }
+  ]
+ ],
+ "turns": [
+  {
+   "turn": 0,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 1,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 2,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 3,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 4,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.005
+   }
+  },
+  {
+   "turn": 5,
+   "moves": {
+    "0": "RIGHT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.001,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 6,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 7,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 8,
+   "moves": {
+    "0": "UP",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 9,
+   "moves": {
+    "0": "LEFT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.005,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 10,
+   "moves": {
+    "0": "LEFT",
+    "1": "LEFT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.024,
+    "1": 0.025
+   }
+  },
+  {
+   "turn": 11,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 12,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 13,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.014,
+    "1": 0.012
+   }
+  },
+  {
+   "turn": 14,
+   "moves": {
+    "0": "UP",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 15,
+   "moves": {
+    "0": "UP",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 16,
+   "moves": {
+    "0": "UP",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 17,
+   "moves": {
+    "0": "RIGHT",
+    "1": "UP"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.005,
+    "1": 0.004
+   }
+  },
+  {
+   "turn": 18,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.008,
+    "1": 0.008
+   }
+  },
+  {
+   "turn": 19,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.018,
+    "1": 0.018
+   }
+  },
+  {
+   "turn": 20,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.006,
+    "1": 0.006
+   }
+  },
+  {
+   "turn": 21,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.006,
+    "1": 0.005
+   }
+  },
+  {
+   "turn": 22,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.004,
+    "1": 0.003
+   }
+  },
+  {
+   "turn": 23,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.003,
+    "1": 0.004
+   }
+  },
+  {
+   "turn": 24,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.005,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 25,
+   "moves": {
+    "0": "RIGHT",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.004,
+    "1": 0.004
+   }
+  },
+  {
+   "turn": 26,
+   "moves": {
+    "0": "RIGHT",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.013,
+    "1": 0.012
+   }
+  },
+  {
+   "turn": 27,
+   "moves": {
+    "0": "DOWN",
+    "1": "RIGHT"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.004
+   }
+  },
+  {
+   "turn": 28,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.006,
+    "1": 0.006
+   }
+  },
+  {
+   "turn": 29,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {},
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.002
+   }
+  },
+  {
+   "turn": 30,
+   "moves": {
+    "0": "DOWN",
+    "1": "DOWN"
+   },
+   "notes": {},
+   "errors": {
+    "1": "no running policy"
+   },
+   "llm_calls": {
+    "0": 0,
+    "1": 0
+   },
+   "compute_s": {
+    "0": 0.002,
+    "1": 0.0
+   }
+  }
+ ]
+}

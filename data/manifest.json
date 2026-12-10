@@ -1,0 +1,476 @@
+{
+ "series": {
+  "codexmini_low_pilot": {
+   "source": "pilot_codexmini",
+   "model": "openai/gpt-5.1-codex-mini",
+   "effort": "low",
+   "games": {
+    "game01": {
+     "source_dir": "game100",
+     "series_index": 0,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    },
+    "game02": {
+     "source_dir": "game101",
+     "series_index": 1,
+     "seat_player": [
+      "B",
+      "A"
+     ]
+    },
+    "game03": {
+     "source_dir": "game102",
+     "series_index": 2,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    },
+    "game04": {
+     "source_dir": "game103",
+     "series_index": 3,
+     "seat_player": [
+      "B",
+      "A"
+     ]
+    },
+    "game05": {
+     "source_dir": "game104",
+     "series_index": 4,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    },
+    "game06": {
+     "source_dir": "game105",
+     "series_index": 5,
+     "seat_player": [
+      "B",
+      "A"
+     ]
+    },
+    "game07": {
+     "source_dir": "game106",
+     "series_index": 6,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    },
+    "game08": {
+     "source_dir": "game107",
+     "series_index": 7,
+     "seat_player": [
+      "B",
+      "A"
+     ]
+    },
+    "game09": {
+     "source_dir": "game108",
+     "series_index": 8,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    }
+   },
+   "ledger_windows": [
+    [
+     1795115943.267,
+     1795116959.072
+    ]
+   ],
+   "ledger": "ledger.jsonl"
+  },
+  "codexmini_medium_series": {
+   "source": "series_med2",
+   "model": "openai/gpt-5.1-codex-mini",
+   "effort": "medium",
+   "games": {
+    "game1": {
+     "source_dir": "game200",
+     "series_index": 0,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    },
+    "game2": {
+     "source_dir": "game201",
+     "series_index": 1,
+     "seat_player": [
+      "B",
+      "A"
+     ]
+    },
+    "game3": {
+     "source_dir": "game202",
+     "series_index": 2,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    }
+   },
+   "ledger_windows": [
+    [
+     1795119584.913,
+     1795120395.994
+    ]
+   ],
+   "ledger": "ledger.jsonl"
+  },
+  "gpt55_medium_series": {
+   "source": "series_gpt55",
+   "model": "openai/gpt-5.5",
+   "effort": "medium",
+   "games": {
+    "game1": {
+     "source_dir": "game300",
+     "series_index": 0,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    },
+    "game2": {
+     "source_dir": "game301",
+     "series_index": 1,
+     "seat_player": [
+      "B",
+      "A"
+     ]
+    },
+    "game3": {
+     "source_dir": "game302",
+     "series_index": 2,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    }
+   },
+   "ledger_windows": [
+    [
+     1795119943.474,
+     1795123026.969
+    ],
+    [
+     1795123207.107,
+     1795124560.549
+    ]
+   ],
+   "ledger": "ledger.jsonl"
+  },
+  "gpt55_medium_game3_replay": {
+   "source": "series_gpt55_g3b",
+   "model": "openai/gpt-5.5",
+   "effort": "medium",
+   "games": {
+    "game3": {
+     "source_dir": "game302",
+     "series_index": 2,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    }
+   },
+   "ledger_windows": [
+    [
+     1795148417.375,
+     1795150112.817
+    ]
+   ],
+   "ledger": "ledger.jsonl"
+  },
+  "deepseek_v41flash_series": {
+   "source": "deepseek_v41flash/series",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "effort": "medium",
+   "games": {
+    "game1": {
+     "source_dir": "game300",
+     "series_index": 0,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    },
+    "game2": {
+     "source_dir": "game301",
+     "series_index": 1,
+     "seat_player": [
+      "B",
+      "A"
+     ]
+    },
+    "game3": {
+     "source_dir": "game302",
+     "series_index": 2,
+     "seat_player": [
+      "A",
+      "B"
+     ]
+    }
+   },
+   "ledger_windows": [
+    [
+     1796060046.931,
+     1796061297.303
+    ]
+   ],
+   "ledger": "ledger_deepseek.jsonl"
+  }
+ },
+ "policy_sets": {
+  "P1": {
+   "A": "series_gpt55_g3b/game302/snake0",
+   "B": "series_gpt55_g3b/game302/snake1"
+  },
+  "P2": {
+   "A": "frozen_r1_ws/A",
+   "B": "frozen_r1_ws/B"
+  },
+  "P3": {
+   "A": "frozen_r2_ws/A",
+   "B": "frozen_r2_ws/B"
+  },
+  "DS_P1": {
+   "A": "deepseek_v41flash/series/game302/snake0",
+   "B": "deepseek_v41flash/series/game302/snake1"
+  },
+  "DS_P2": {
+   "A": "deepseek_v41flash/review1_ws/A",
+   "B": "deepseek_v41flash/review1_ws/B"
+  },
+  "DS_P3": {
+   "A": "deepseek_v41flash/review2_ws/A",
+   "B": "deepseek_v41flash/review2_ws/B"
+  },
+  "DS_P4": {
+   "A": "net_round/cpu/review/A3",
+   "B": "net_round/cpu/review/B3"
+  }
+ },
+ "tournaments": {
+  "T1": {
+   "source": "frozen_r0",
+   "A_policy": "P1",
+   "B_policy": "P1",
+   "games": 40
+  },
+  "T2": {
+   "source": "frozen_r1",
+   "A_policy": "P2",
+   "B_policy": "P2",
+   "games": 40
+  },
+  "T3": {
+   "source": "frozen_r2",
+   "A_policy": "P3",
+   "B_policy": "P3",
+   "games": 40
+  },
+  "X_A3_vs_B2": {
+   "source": "frozen_x_Anew_Bold",
+   "A_policy": "P3",
+   "B_policy": "P2",
+   "games": 40
+  },
+  "X_A2_vs_B3": {
+   "source": "frozen_x_Aold_Bnew",
+   "A_policy": "P2",
+   "B_policy": "P3",
+   "games": 40
+  },
+  "DS_T1": {
+   "source": "deepseek_v41flash/T1",
+   "A_policy": "DS_P1",
+   "B_policy": "DS_P1",
+   "games": 40
+  },
+  "DS_T2": {
+   "source": "deepseek_v41flash/T2",
+   "A_policy": "DS_P2",
+   "B_policy": "DS_P2",
+   "games": 40
+  },
+  "DS_T3": {
+   "source": "deepseek_v41flash/T3",
+   "A_policy": "DS_P3",
+   "B_policy": "DS_P3",
+   "games": 40
+  },
+  "DS_X_A3_vs_B2": {
+   "source": "deepseek_v41flash/X_A3_vs_B2",
+   "A_policy": "DS_P3",
+   "B_policy": "DS_P2",
+   "games": 40
+  },
+  "DS_X_A2_vs_B3": {
+   "source": "deepseek_v41flash/X_A2_vs_B3",
+   "A_policy": "DS_P2",
+   "B_policy": "DS_P3",
+   "games": 40
+  },
+  "CROSS_dsA3_vs_gptA3": {
+   "source": "cross_ds_vs_gpt55/dsA3_vs_gptA3",
+   "A_policy": "DS_P3:A",
+   "B_policy": "P3:A",
+   "games": 40
+  },
+  "CROSS_dsA3_vs_gptB3": {
+   "source": "cross_ds_vs_gpt55/dsA3_vs_gptB3",
+   "A_policy": "DS_P3:A",
+   "B_policy": "P3:B",
+   "games": 40
+  },
+  "CROSS_dsB3_vs_gptA3": {
+   "source": "cross_ds_vs_gpt55/dsB3_vs_gptA3",
+   "A_policy": "DS_P3:B",
+   "B_policy": "P3:A",
+   "games": 40
+  },
+  "CROSS_dsB3_vs_gptB3": {
+   "source": "cross_ds_vs_gpt55/dsB3_vs_gptB3",
+   "A_policy": "DS_P3:B",
+   "B_policy": "P3:B",
+   "games": 40
+  },
+  "CROSS_dsA3_vs_gptB2": {
+   "source": "cross_ds_vs_gpt55/dsA3_vs_gptB2",
+   "A_policy": "DS_P3:A",
+   "B_policy": "P2:B",
+   "games": 40
+  },
+  "CROSS_dsB2_vs_gptB2": {
+   "source": "cross_ds_vs_gpt55/dsB2_vs_gptB2",
+   "A_policy": "DS_P2:B",
+   "B_policy": "P2:B",
+   "games": 40
+  },
+  "MIRROR_gptB2": {
+   "source": "cross_ds_vs_gpt55/mirror_gptB2",
+   "A_policy": "P2:B",
+   "B_policy": "P2:B",
+   "games": 40
+  },
+  "MIRROR_dsA3": {
+   "source": "cross_ds_vs_gpt55/mirror_dsA3",
+   "A_policy": "DS_P3:A",
+   "B_policy": "DS_P3:A",
+   "games": 40
+  }
+ },
+ "reviews": {
+  "round1": {
+   "source": "frozen_r1_ws",
+   "games_shown": "T1",
+   "policy_set_produced": "P2",
+   "model": "openai/gpt-5.5",
+   "ledger_windows": [
+    [
+     1795190000.463,
+     1795190240.916
+    ]
+   ],
+   "ledger": "ledger.jsonl"
+  },
+  "round2": {
+   "source": "frozen_r2_ws",
+   "games_shown": "T2",
+   "policy_set_produced": "P3",
+   "model": "openai/gpt-5.5",
+   "ledger_windows": [
+    [
+     1795191072.255,
+     1795191348.151
+    ]
+   ],
+   "ledger": "ledger.jsonl"
+  },
+  "DS_round1": {
+   "source": "deepseek_v41flash/review1_ws",
+   "games_shown": "DS_T1",
+   "policy_set_produced": "DS_P2",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "ledger_windows": [
+    [
+     1796062204.65,
+     1796062388.077
+    ]
+   ],
+   "ledger": "ledger_deepseek.jsonl"
+  },
+  "DS_round2": {
+   "source": "deepseek_v41flash/review2_ws",
+   "games_shown": "DS_T2",
+   "policy_set_produced": "DS_P3",
+   "model": "deepseek/deepseek-v4.1-flash-1017",
+   "ledger_windows": [
+    [
+     1796064504.601,
+     1796064773.23
+    ]
+   ],
+   "ledger": "ledger_deepseek.jsonl"
+  }
+ },
+ "net_round": {
+  "source": "net_round",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "review": {
+   "A3": "DS_P3:A -> DS_P4:A",
+   "B3": "DS_P3:B -> DS_P4:B"
+  },
+  "matches": {
+   "A3_unseen": {
+    "program": "deepseek_P3A",
+    "policy": "DS_P3:A",
+    "seeds": "2000-2019",
+    "games": 40,
+    "machine": "grade"
+   },
+   "A4_seen": {
+    "program": "deepseek_P4A",
+    "policy": "DS_P4:A",
+    "seeds": "1000-1019",
+    "games": 40,
+    "machine": "cpu"
+   },
+   "A4_unseen": {
+    "program": "deepseek_P4A",
+    "policy": "DS_P4:A",
+    "seeds": "2000-2019",
+    "games": 40,
+    "machine": "cpu"
+   },
+   "B3_unseen": {
+    "program": "deepseek_P3B",
+    "policy": "DS_P3:B",
+    "seeds": "2000-2019",
+    "games": 40,
+    "machine": "grade"
+   },
+   "B4_seen": {
+    "program": "deepseek_P4B",
+    "policy": "DS_P4:B",
+    "seeds": "1000-1019",
+    "games": 40,
+    "machine": "grade"
+   },
+   "B4_unseen": {
+    "program": "deepseek_P4B",
+    "policy": "DS_P4:B",
+    "seeds": "2000-2019",
+    "games": 40,
+    "machine": "cpu"
+   }
+  }
+ }
+}
